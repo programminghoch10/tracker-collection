@@ -1,86 +1,86 @@
 {
-  "date": "2026-11-28",
-  "datetime": 1795840527,
+  "date": "2026-12-05",
+  "datetime": 1796445050,
   "files": [
     {
-      "date": "2026-11-28",
-      "datetime": 1795840527,
-      "filename": "lineage-23.2-20261128-nightly-avalon-signed.zip",
-      "filepath": "/full/avalon/20261128/lineage-23.2-20261128-nightly-avalon-signed.zip",
+      "date": "2026-12-05",
+      "datetime": 1796445050,
+      "filename": "lineage-24.0-20261205-nightly-avalon-signed.zip",
+      "filepath": "/full/avalon/20261205/lineage-24.0-20261205-nightly-avalon-signed.zip",
       "os_patch_level": "2026-11-01",
-      "os_sdk_level": 36,
-      "ota_property_files": "payload_metadata.bin:5188:203283,payload.bin:5188:2623457669,payload_properties.txt:2623462915:156,apex_info.pb:2393:1370,care_map.pb:3810:1331,metadata:69:701,metadata.pb:838:1507                        ",
-      "sha1": "b37a00284c239e6d17175b48d5ed0f1e78857ddf",
-      "sha256": "7150dd4ebd12769b0560ba9a42f04a099f561905107168a5b95d88e21c1fb999",
-      "size": 2623466062,
+      "os_sdk_level": 37,
+      "ota_property_files": "payload_metadata.bin:5288:181427,payload.bin:5288:2080749017,payload_properties.txt:2080754363:156,apex_info.pb:2381:1509,care_map.pb:3937:1304,metadata:69:701,metadata.pb:838:1495                        ",
+      "sha1": "1b479bbe93e5381302def106b09e01d7d5aa4b31",
+      "sha256": "21c1f900d4e21bbdf655be8be65f057ad579a84d93ceead6964b199a285aa091",
+      "size": 2080757510,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/lineage-23.2-20261128-nightly-avalon-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/lineage-24.0-20261205-nightly-avalon-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/avalon/20261128/boot.img",
-      "sha1": "4f1d5e0e2f7c8d5f6dfbcb66d6bd409158dcffee",
-      "sha256": "0e8487a48b6388f739e38a9e4c0871ce826e1b69e40971ff21bb36803d2de9e6",
+      "filepath": "/full/avalon/20261205/boot.img",
+      "sha1": "ee094866d1099d2658178b7b2e1f6a4021d62d2e",
+      "sha256": "cb379dbc51789a6de7e3f8c9dec0ec6aadd3211012a2e33848450d7c98ab5915",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/avalon/20261128/dtbo.img",
-      "sha1": "2b9345a3e17594b4f236b146a2f402ca9f182470",
-      "sha256": "e4201e0d07b7b19dd58f5caa3503d091ded895620b631fd71394ba6393f264be",
+      "filepath": "/full/avalon/20261205/dtbo.img",
+      "sha1": "89bbdaea43a6890e0bf902fbc8c4e006d69cbdc7",
+      "sha256": "4076d4b89fcbab5a77947071a8b0a6c17326751ec5ed3305575e4444fd268da7",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/dtbo.img"
     },
     {
       "filename": "init_boot.img",
-      "filepath": "/full/avalon/20261128/init_boot.img",
-      "sha1": "0c4732882687d7e27f067e6f18762a3ef2911aed",
-      "sha256": "f6dc37f6df9f08246d750bc2f3cc5b253536344e0da8285b52687007d71b8ef2",
+      "filepath": "/full/avalon/20261205/init_boot.img",
+      "sha1": "c9c1b7e43a00e89d1f5e7917513d385141ee8fdc",
+      "sha256": "5e9c51770bd194dcce8f78d960b2a3d8bdc39f1898ac25b5a14e3bbdd2cb7bc9",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/init_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/init_boot.img"
     },
     {
       "filename": "recovery.img",
-      "filepath": "/full/avalon/20261128/recovery.img",
-      "sha1": "ee33506a7241cfdf053294d55c050ac0595d25c0",
-      "sha256": "e4afab573bed48644e08e6e157294fcd4dfcd4725e23f0b0323d1cc2a01db264",
+      "filepath": "/full/avalon/20261205/recovery.img",
+      "sha1": "ec3068531e827a9f76699d72f5c700ab2f09734e",
+      "sha256": "0fa5eb7a47e3c143b6e1c68eeb69e4685e7143816bca8790a6bc7ebbe393173c",
       "size": 104857600,
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/recovery.img"
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/recovery.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/avalon/20261128/super_empty.img",
-      "sha1": "54ea9dfe41c685d320eb9286ad838afded7feabb",
-      "sha256": "ec03e8b68bd343bb47ae856af55cd76c7daf5b6d5be563cd5464bb1d3091725c",
+      "filepath": "/full/avalon/20261205/super_empty.img",
+      "sha1": "c7dba0e0b1b7aaa443e4a70caa7616fb8fd37f5e",
+      "sha256": "33d60cbbb2d0f76c71059a138e31aa2f4d26e4debbd18bf332c6f088c9b20273",
       "size": 5288,
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/avalon/20261128/vbmeta.img",
-      "sha1": "42eff90346903230b891e9062120048dbd490f51",
-      "sha256": "7b94209595a58125a9cd84e81da6869a5722be9755fa86fb7cc8f4c67839d126",
+      "filepath": "/full/avalon/20261205/vbmeta.img",
+      "sha1": "ed36bfa25d23c77ef35bece495ae23d110aa92ea",
+      "sha256": "74cb8b368e30f51d05adef2fb2bf769dba9bf672b4207b5c34b1b6bd7266aeca",
       "size": 12288,
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/avalon/20261128/vendor_boot.img",
-      "sha1": "54a9c429bc90a6d9ebb3c293fbd66cfe952010c7",
-      "sha256": "d5cc9147d911b724127046521604bf0cc3ba5c6152010ffc89d9c85c1b2ac249",
+      "filepath": "/full/avalon/20261205/vendor_boot.img",
+      "sha1": "c65b10a5d7be7249d61b4098e75597acaf09115d",
+      "sha256": "f921dd1528a40be670da7d72b48b9f4d57d36580206a862a8c9d217d85a0376d",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/avalon/20261128/build-manifest.xml",
-      "sha1": "8bf15878d8e62c3dbcccef61fa24c7a246b64b3e",
-      "sha256": "18916fa62ebee4d956b6d274617d9f7c42e3b8d225531feba90487acc42ad426",
-      "size": 286127,
-      "url": "https://mirrorbits.lineageos.org/full/avalon/20261128/build-manifest.xml"
+      "filepath": "/full/avalon/20261205/build-manifest.xml",
+      "sha1": "c2707b1394f11838d1d103f20abccb48644d2e7f",
+      "sha256": "4d5922897e9b5420ef65048f5de3955b5bd8f80e250d841115399bc36c5254b0",
+      "size": 306222,
+      "url": "https://mirrorbits.lineageos.org/full/avalon/20261205/build-manifest.xml"
     }
   ],
   "type": "nightly",
-  "version": "23.2"
+  "version": "24.0"
 }
