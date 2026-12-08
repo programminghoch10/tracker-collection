@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-01",
-  "datetime": 1796108623,
+  "date": "2026-12-08",
+  "datetime": 1796701358,
   "files": [
     {
-      "date": "2026-12-01",
-      "datetime": 1796108623,
-      "filename": "lineage-22.2-20261201-nightly-crosshatch-signed.zip",
-      "filepath": "/full/crosshatch/20261201/lineage-22.2-20261201-nightly-crosshatch-signed.zip",
+      "date": "2026-12-08",
+      "datetime": 1796701358,
+      "filename": "lineage-22.2-20261208-nightly-crosshatch-signed.zip",
+      "filepath": "/full/crosshatch/20261208/lineage-22.2-20261208-nightly-crosshatch-signed.zip",
       "os_patch_level": "2026-11-01",
       "os_sdk_level": 35,
-      "ota_property_files": "payload_metadata.bin:4062:113831,payload.bin:4062:1095813048,payload_properties.txt:1095817168:156,apex_info.pb:2008:1157,care_map.pb:3212:803,metadata:69:683,metadata.pb:820:1140                        ",
-      "sha1": "1c643612e15495b9f18febaec7abf69332dd4813",
-      "sha256": "4e9e2106871663610d36a868b835dd0770f2703bad3d91034541573395af0077",
-      "size": 1095820319,
+      "ota_property_files": "payload_metadata.bin:4062:113831,payload.bin:4062:1095803322,payload_properties.txt:1095807442:156,apex_info.pb:2008:1157,care_map.pb:3212:803,metadata:69:683,metadata.pb:820:1140                        ",
+      "sha1": "5bf0d9b2d4b8f3eafe76eba8a58d82f231d2df08",
+      "sha256": "54049388f486d7c462131d4ce4b8f1a137e0e8cd9faf54cbeb95b42db2b149cc",
+      "size": 1095810593,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261201/lineage-22.2-20261201-nightly-crosshatch-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261208/lineage-22.2-20261208-nightly-crosshatch-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/crosshatch/20261201/boot.img",
-      "sha1": "6b153e8981a88a8eab0a51ff6ec886c2c842f8d9",
-      "sha256": "498d1b620874ab223b0de81063dde1d2f83dce54ca42efa1fff67da02bf85fac",
+      "filepath": "/full/crosshatch/20261208/boot.img",
+      "sha1": "08bcc8ee57caed67a1f94b290187a0a2ec853023",
+      "sha256": "d1c2285d1b2429def27c481a4745ffd60d54a36d57ee8bba7eec596268112bc9",
       "size": 67108864,
-      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261201/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261208/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/crosshatch/20261201/dtbo.img",
-      "sha1": "8f7126f74a7941263746d577e1fd88d3495cdb3c",
-      "sha256": "a60f36116fbcdfdb5a9fbc86e2a2286874225d73eb35f29ba63ffa681352d0e1",
+      "filepath": "/full/crosshatch/20261208/dtbo.img",
+      "sha1": "02a589ec90943c89b8ff10de8b47e1ceae02f4d2",
+      "sha256": "70ae0c5b831f804e7dd6f13568a227d09ca41361677fcd2b4d590ac55c40e4cd",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261201/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261208/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/crosshatch/20261201/super_empty.img",
+      "filepath": "/full/crosshatch/20261208/super_empty.img",
       "sha1": "937e8c88b3a4daa09b88e0dfba8798dd3e4351bf",
       "sha256": "91e88fad448ba9cff9ba752a750b2151c3778f5b2252bf066014973b73a6ff88",
       "size": 4720,
-      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261201/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261208/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/crosshatch/20261201/vbmeta.img",
-      "sha1": "04b94ed11865ea26e846bdf59c8d2cd02b31b6a7",
-      "sha256": "ad5debe3b37b9353e80419a7a5258d27829fd8f29c143b8b09be3ab879f5d0f7",
+      "filepath": "/full/crosshatch/20261208/vbmeta.img",
+      "sha1": "93b7088159b88db89d3368fb4e6e654c052847be",
+      "sha256": "3af5b70bc2d52fa9dfa1c6697800864cc902bdbd191fe8accb21c55017662e04",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261201/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261208/vbmeta.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/crosshatch/20261201/build-manifest.xml",
-      "sha1": "22b6435c00b0797a7af8856441db98585854a4fe",
-      "sha256": "bd425e3e23b127d6d2738f3acb9b0e5cd437836f45068d597f099e2bfeabf60e",
-      "size": 284133,
-      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261201/build-manifest.xml"
+      "filepath": "/full/crosshatch/20261208/build-manifest.xml",
+      "sha1": "11a0065aa2c1e754310e0e1d3e389bd4e894c9bc",
+      "sha256": "d6b5e32ffc207289e78065a48921546df829d0ffd71658a64159b94f55b78e96",
+      "size": 284103,
+      "url": "https://mirrorbits.lineageos.org/full/crosshatch/20261208/build-manifest.xml"
     }
   ],
   "type": "nightly",
