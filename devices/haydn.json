@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-01",
-  "datetime": 1796099029,
+  "date": "2026-12-08",
+  "datetime": 1796695366,
   "files": [
     {
-      "date": "2026-12-01",
-      "datetime": 1796099029,
-      "filename": "lineage-23.2-20261201-nightly-haydn-signed.zip",
-      "filepath": "/full/haydn/20261201/lineage-23.2-20261201-nightly-haydn-signed.zip",
+      "date": "2026-12-08",
+      "datetime": 1796695366,
+      "filename": "lineage-23.2-20261208-nightly-haydn-signed.zip",
+      "filepath": "/full/haydn/20261208/lineage-23.2-20261208-nightly-haydn-signed.zip",
       "os_patch_level": "2026-11-01",
       "os_sdk_level": 36,
-      "ota_property_files": "payload_metadata.bin:4657:160090,payload.bin:4657:1613591575,payload_properties.txt:1613596290:156,apex_info.pb:2158:1279,care_map.pb:3484:1126,metadata:69:694,metadata.pb:831:1279                        ",
-      "sha1": "b5ea13e325145db8acd70ce53a831b8988367a8a",
-      "sha256": "e41e0cfaf03e76b35f3638bbd3344a70711510dab645b8f659f80ef392e389af",
-      "size": 1613599437,
+      "ota_property_files": "payload_metadata.bin:4657:160090,payload.bin:4657:1613599682,payload_properties.txt:1613604397:156,apex_info.pb:2158:1279,care_map.pb:3484:1126,metadata:69:694,metadata.pb:831:1279                        ",
+      "sha1": "6d1665069bc4c7bec1aa998c93fc15e1b4c0fb50",
+      "sha256": "7894c1101a2bf34c8de31f7538b8b561a64391593412ebd80fe51cdaaccfacea",
+      "size": 1613607544,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/haydn/20261201/lineage-23.2-20261201-nightly-haydn-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/haydn/20261208/lineage-23.2-20261208-nightly-haydn-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/haydn/20261201/boot.img",
-      "sha1": "de74615cad225bff3affaf9f890b88d6bacd1cb9",
-      "sha256": "48fc9e5736f511b381e64c9c2668e65f510cae74682ca8e98f935c215af6295d",
+      "filepath": "/full/haydn/20261208/boot.img",
+      "sha1": "150d74aaa8a636c2a4a7e72363a61cd4d309965b",
+      "sha256": "f8d2c5dfa01f5e48561a5efe0c1e7b7e44de6a742c7db325bd7f64a44fb75fc8",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/haydn/20261201/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/haydn/20261208/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/haydn/20261201/dtbo.img",
-      "sha1": "5429d64de65596a4378085992bd701f0e4c0a1ca",
-      "sha256": "438482e8496538a714bbfd313073713fe55bf834050f136ed2f280a3f6b6a5a6",
+      "filepath": "/full/haydn/20261208/dtbo.img",
+      "sha1": "cdd3a1e7d2b1b2765f706cabf19116561ecf90ef",
+      "sha256": "2357756b193c1476546fe7ca4ec81f00b59da1d96f059d6ead88a209b1d01cb5",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/haydn/20261201/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/haydn/20261208/dtbo.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/haydn/20261201/vbmeta.img",
-      "sha1": "1bea8f90f64dd2679aa9d40ccbcc6f21a92c423a",
-      "sha256": "54e6f6522f472086b2a2491458af09e80b47abc2ce42efdc8196edd5ac03b9cf",
+      "filepath": "/full/haydn/20261208/vbmeta.img",
+      "sha1": "705b9f9bd8e2f8b835b4762389d374eaa5551d9a",
+      "sha256": "dd18b5b292f991500688ced9e12ca6ace0841398b614ef2531f7f623fda94572",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/haydn/20261201/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/haydn/20261208/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/haydn/20261201/vendor_boot.img",
-      "sha1": "0de8e6e02327d6d9078c878b9f6c669029192c87",
-      "sha256": "2251d948579a6e8f5e79d53e9a4abbb491a7667e7fdf7aa9b399527e2b893ee7",
+      "filepath": "/full/haydn/20261208/vendor_boot.img",
+      "sha1": "f52d1fc38de6b1c10136a36651706623701b6bc1",
+      "sha256": "8a68e5e9a913c1284ac33d007dfdd41bf3c453a4629618a3858868d72c19d353",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/haydn/20261201/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/haydn/20261208/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/haydn/20261201/build-manifest.xml",
-      "sha1": "698e9e9e918072dd6a5120f3066a305f67957a62",
-      "sha256": "f9e7376e90e09c88fc62eaff4199fa6c5f8d93f776f9393f93051c10af18373d",
-      "size": 285597,
-      "url": "https://mirrorbits.lineageos.org/full/haydn/20261201/build-manifest.xml"
+      "filepath": "/full/haydn/20261208/build-manifest.xml",
+      "sha1": "8aff8b8feb43936d76b656344ee2bed3096a6b42",
+      "sha256": "cdc43dd31b38f1c6fb588c9646932c4b04300f846b472650dc9c317f31bf3927",
+      "size": 285558,
+      "url": "https://mirrorbits.lineageos.org/full/haydn/20261208/build-manifest.xml"
     }
   ],
   "type": "nightly",
