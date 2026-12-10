@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-03",
-  "datetime": 1796283787,
+  "date": "2026-12-10",
+  "datetime": 1796870162,
   "files": [
     {
-      "date": "2026-12-03",
-      "datetime": 1796283787,
-      "filename": "lineage-24.0-20261203-nightly-capri-signed.zip",
-      "filepath": "/full/capri/20261203/lineage-24.0-20261203-nightly-capri-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-10",
+      "datetime": 1796870162,
+      "filename": "lineage-24.0-20261210-nightly-capri-signed.zip",
+      "filepath": "/full/capri/20261210/lineage-24.0-20261210-nightly-capri-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4247:146504,payload.bin:4247:1147975992,payload_properties.txt:1147980297:156,apex_info.pb:1946:1414,care_map.pb:3407:793,metadata:69:673,metadata.pb:810:1088                        ",
-      "sha1": "ace7adae1fc005a8fcaec92c862bdef27fbc8fab",
-      "sha256": "bc442e1a1e02c20f7bbea6dc08f9f6809c80df3579f8407009dd691eafd8a10b",
-      "size": 1147983444,
+      "ota_property_files": "payload_metadata.bin:4247:146504,payload.bin:4247:1147987682,payload_properties.txt:1147991987:156,apex_info.pb:1946:1414,care_map.pb:3407:793,metadata:69:673,metadata.pb:810:1088                        ",
+      "sha1": "192e665c1322afddec3108e1ebfa4b1106c3c949",
+      "sha256": "1ccd43e56f24e8b2b4ff5b079e6cc7c8016276c32f48cfe016e3ca33723d0e1b",
+      "size": 1147995134,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/capri/20261203/lineage-24.0-20261203-nightly-capri-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/capri/20261210/lineage-24.0-20261210-nightly-capri-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/capri/20261203/boot.img",
-      "sha1": "86e472d030ac0190cf751ffb5c1167117b2d4f69",
-      "sha256": "9eca1244a956b50949d8ba8a10ba5467f62a199e9eb783bfd74c99b555d0e1ec",
+      "filepath": "/full/capri/20261210/boot.img",
+      "sha1": "3bdf8948e35968b00bf7bdcb3768b76e13a8866c",
+      "sha256": "5b425da823d3ad6f04fa4a0697aac1c781967ac91769d4e87a4636b862df50e0",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/capri/20261203/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/capri/20261210/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/capri/20261203/dtbo.img",
-      "sha1": "396a6d39149b97829b2d232dc068f4a748f1d9d4",
-      "sha256": "88b152703401edb6c8cea0697457cbf9157aedc86c577d67f44c1731a8e33fd9",
+      "filepath": "/full/capri/20261210/dtbo.img",
+      "sha1": "e08db8161947333549b342a01420853e668d60cd",
+      "sha256": "b0e26a2db4257b91fe545123ccc2100e060097f029e78dd2f1df9563f6109a93",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/capri/20261203/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/capri/20261210/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/capri/20261203/super_empty.img",
+      "filepath": "/full/capri/20261210/super_empty.img",
       "sha1": "05738efe65a6c424118093dcf1d7e054e81d6518",
       "sha256": "f2551893ea0691087c27c29cc01fae5627552dce0fc3a9e8747f45b1a2c863ad",
       "size": 4848,
-      "url": "https://mirrorbits.lineageos.org/full/capri/20261203/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/capri/20261210/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/capri/20261203/vbmeta.img",
-      "sha1": "86dc0dbcf6d496c3a6344cc62a7aeb99819e253a",
-      "sha256": "28c14cb2fadd0b3c916815b2ba87d9755b48d2f881a7c0c690ab941ae5513373",
+      "filepath": "/full/capri/20261210/vbmeta.img",
+      "sha1": "e18eed3a00bfe6f73387ed2c29d0797209069d16",
+      "sha256": "c7af4ef75c3a481df175241e2a5b91c67f765e4c83f6e1ad684b717521ebb6f9",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/capri/20261203/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/capri/20261210/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/capri/20261203/vendor_boot.img",
-      "sha1": "5eeeeb0271d0a420faae61d1534b83461b0fd555",
-      "sha256": "2c734e16d84cb1bf32c611d7e66ef5b38912be669ea66733fcf817adf5f6aa01",
+      "filepath": "/full/capri/20261210/vendor_boot.img",
+      "sha1": "7423c8584ebcf4530b0cbc11f9b9b6d26b2ffb60",
+      "sha256": "cbe4ab899efb6cc58f382410d563619d7c1d2d763c5e99791e95c8a6c7796b2b",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/capri/20261203/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/capri/20261210/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/capri/20261203/build-manifest.xml",
-      "sha1": "bb8232a8bdce6b015886720c59838d866b4e1d07",
-      "sha256": "9926d92a0656acb6d2e6b4922b764487c6193160944cd1e567271edbeceb968f",
-      "size": 305708,
-      "url": "https://mirrorbits.lineageos.org/full/capri/20261203/build-manifest.xml"
+      "filepath": "/full/capri/20261210/build-manifest.xml",
+      "sha1": "6c2d4b29325105034c3956426e679792f1eab957",
+      "sha256": "7a56a8e47dba7593f792a69791e389785fe804d124aa10e56284a09592422b85",
+      "size": 305695,
+      "url": "https://mirrorbits.lineageos.org/full/capri/20261210/build-manifest.xml"
     }
   ],
   "type": "nightly",
