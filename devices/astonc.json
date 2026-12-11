@@ -1,84 +1,84 @@
 {
-  "date": "2026-12-04",
-  "datetime": 1796342593,
+  "date": "2026-12-11",
+  "datetime": 1796957500,
   "files": [
     {
-      "date": "2026-12-04",
-      "datetime": 1796342593,
-      "filename": "lineage-24.0-20261204-nightly-astonc-signed.zip",
-      "filepath": "/full/astonc/20261204/lineage-24.0-20261204-nightly-astonc-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-11",
+      "datetime": 1796957500,
+      "filename": "lineage-24.0-20261211-nightly-astonc-signed.zip",
+      "filepath": "/full/astonc/20261211/lineage-24.0-20261211-nightly-astonc-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:5062:195436,payload.bin:5062:2384711475,payload_properties.txt:2384716595:156,apex_info.pb:2306:1414,care_map.pb:3767:1248,metadata:69:692,metadata.pb:829:1429                        ",
-      "sha1": "f04e2ce1a2313f0567e747fbb28baeed502b392a",
-      "sha256": "dd2328bc0b0d3c8ed8ceb84d128fe7184637c5e8889cb378a7579c9c21843bff",
-      "size": 2384719742,
+      "ota_property_files": "payload_metadata.bin:5062:195434,payload.bin:5062:2384964612,payload_properties.txt:2384969732:156,apex_info.pb:2306:1414,care_map.pb:3767:1248,metadata:69:692,metadata.pb:829:1429                        ",
+      "sha1": "fbef41d1a6d22301e39eec1a3845f5c1d3246fb6",
+      "sha256": "95b1158bd08f84dbdbbac00f58768d75a40594b635e9755e37a1e64dd6bca29b",
+      "size": 2384972879,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/lineage-24.0-20261204-nightly-astonc-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/lineage-24.0-20261211-nightly-astonc-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/astonc/20261204/boot.img",
-      "sha1": "1bca20cca6407f881491aca26776378e93490b51",
-      "sha256": "12b845da610fafb4fd70a7fceee550d6c318e7e53e422ad8b031cb4603258fab",
+      "filepath": "/full/astonc/20261211/boot.img",
+      "sha1": "dfde4e75e264d7afdba91124de063f7c66a574ac",
+      "sha256": "e65669286fd1c088d01fe27403cb6d0d0b499cb4723dee277f2fda79d77cc8cd",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/astonc/20261204/dtbo.img",
-      "sha1": "a79f8d66d9b31a3eb9b5a916da1d4e1460259ec5",
-      "sha256": "b60f91d2ec795df85c6d083bdb1aea74def08994944fe278bbeffe80f392e32c",
+      "filepath": "/full/astonc/20261211/dtbo.img",
+      "sha1": "4565e3cd497a00dfbcec4722ba607b6ac6780e4d",
+      "sha256": "a304317e73d07851db713d928eb096b96e6077a93d9816db6d674aa7752890df",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/dtbo.img"
     },
     {
       "filename": "init_boot.img",
-      "filepath": "/full/astonc/20261204/init_boot.img",
-      "sha1": "8661acad10a88f8d82978849d671ee9c2c9cf81d",
-      "sha256": "1ad067f22988cb3f523442f628f36cc4bb89e305c88e8796ab396d1a9956e472",
+      "filepath": "/full/astonc/20261211/init_boot.img",
+      "sha1": "f1e6d0a96411045d012300827f314f6460b6426e",
+      "sha256": "31f9ad7be372cbcc722f4223cf89b1bc04eb85fc34e8a64fd54d5a7e6797f223",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/init_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/init_boot.img"
     },
     {
       "filename": "recovery.img",
-      "filepath": "/full/astonc/20261204/recovery.img",
-      "sha1": "c0d114534b6ff4dd146294794dde25f23ae23349",
-      "sha256": "86c6aec0bbab4a2f0064565c307665cf6b36cf76a5275d4cfc5c5cde42fc4877",
+      "filepath": "/full/astonc/20261211/recovery.img",
+      "sha1": "816b5bdcc874a73eba6ede5459dc68739e452dd2",
+      "sha256": "2ded93dee424c04d2bdf5e290f11a65debe5cfbeb07602290142d64154c26e4e",
       "size": 104857600,
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/recovery.img"
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/recovery.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/astonc/20261204/super_empty.img",
+      "filepath": "/full/astonc/20261211/super_empty.img",
       "sha1": "1f48349418e312c11a0d1c91809d35646ef66a6a",
       "sha256": "3b8c68eb10fd9194cf382abcabdf38b995a3aaeb2d6dc9767234ff8ada660361",
       "size": 5288,
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/astonc/20261204/vbmeta.img",
-      "sha1": "0699f83d50a8db416ebaec803f42bd0c48c5f07b",
-      "sha256": "e49f9f64fe9e4a7a8179e624cefa9da7674fc70fe6822de4ebf0654a98c5a566",
+      "filepath": "/full/astonc/20261211/vbmeta.img",
+      "sha1": "708b5a5eb275fc8eed05da847d051f9a2515491f",
+      "sha256": "91968ed9fa1043f0d40bcbad10a0cf5b9b2423ba15ecab4ebc5d8db29594a885",
       "size": 12288,
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/astonc/20261204/vendor_boot.img",
-      "sha1": "49e44c2a16db2b07ed9dcfbb9354e45edf0df9d9",
-      "sha256": "ac0f33da155662e2afa3249512aa261f0029f5bfc066ac6cfc44bc75bf941a34",
+      "filepath": "/full/astonc/20261211/vendor_boot.img",
+      "sha1": "eeaf6285d553b26f265241178ae01fd0a66eb581",
+      "sha256": "f2a9e43246b9ebb39b19906cdc781d0a9ec8a53db5c61253240b29175534ce5e",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/astonc/20261204/build-manifest.xml",
-      "sha1": "b84630e720bcefdad72d9642f6800319d3f7e9c6",
-      "sha256": "63a9e59f051a53b79b35c6beebe8de6a854262d76352b71b7d82eab364d48d12",
-      "size": 306482,
-      "url": "https://mirrorbits.lineageos.org/full/astonc/20261204/build-manifest.xml"
+      "filepath": "/full/astonc/20261211/build-manifest.xml",
+      "sha1": "58ed3a0e2c41dc27e57e74ba1978107a2592873a",
+      "sha256": "be0e3e009e655ad833658f6474c689ea6e6d8c94ea64203fde5fd81083719c20",
+      "size": 306469,
+      "url": "https://mirrorbits.lineageos.org/full/astonc/20261211/build-manifest.xml"
     }
   ],
   "type": "nightly",
