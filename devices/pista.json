@@ -1,84 +1,84 @@
 {
-  "date": "2026-12-04",
-  "datetime": 1796363901,
+  "date": "2026-12-11",
+  "datetime": 1796963970,
   "files": [
     {
-      "date": "2026-12-04",
-      "datetime": 1796363901,
-      "filename": "lineage-24.0-20261204-nightly-pista-signed.zip",
-      "filepath": "/full/pista/20261204/lineage-24.0-20261204-nightly-pista-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-11",
+      "datetime": 1796963970,
+      "filename": "lineage-24.0-20261211-nightly-pista-signed.zip",
+      "filepath": "/full/pista/20261211/lineage-24.0-20261211-nightly-pista-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:5138:219033,payload.bin:5138:3246362227,payload_properties.txt:3246367423:156,apex_info.pb:2295:1508,care_map.pb:3850:1241,metadata:69:691,metadata.pb:828:1419                        ",
-      "sha1": "66b475bf0d90076d5f28e069541ac451cd9e550c",
-      "sha256": "6ef4edac48a4ff6d0fd3a9d2bc2832d2fe6f768782fa02355bce4e129d0ae6d0",
-      "size": 3246370570,
+      "ota_property_files": "payload_metadata.bin:5138:218973,payload.bin:5138:3244227036,payload_properties.txt:3244232232:156,apex_info.pb:2295:1508,care_map.pb:3850:1241,metadata:69:691,metadata.pb:828:1419                        ",
+      "sha1": "646463e2fa130bb5cb4b08008e1952e75cfc2b6d",
+      "sha256": "db5b2e6bb16adc36f315d8c5bdee4a59ff8f041b425f46e39b9797ce944fe685",
+      "size": 3244235379,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/lineage-24.0-20261204-nightly-pista-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/lineage-24.0-20261211-nightly-pista-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/pista/20261204/boot.img",
-      "sha1": "2fb018b6d652b0f4cff4a866777422284cdfd31e",
-      "sha256": "cf5b43067f9e53ed02bf5696a5975705888dc7d2cc57deca6b786b4a18a0f536",
+      "filepath": "/full/pista/20261211/boot.img",
+      "sha1": "c0aee6e9b1ee5db366d16ce7cd8badeaaea0c03b",
+      "sha256": "b97b2b3c0c9a219667b20e9ee179a96c7d63a2e9a5a51fb38f512f3b92684756",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/pista/20261204/dtbo.img",
-      "sha1": "a37fc6f0390bcba26c1b6939788e86d50c136964",
-      "sha256": "e4bbf845c7550ef4654c74fae212a20b5d64c9aec29e37ad5af3f5fee8b24936",
+      "filepath": "/full/pista/20261211/dtbo.img",
+      "sha1": "1813fcf5274d6c86c82b3597c35a85f91b26ac4f",
+      "sha256": "6acb3cb4efd6243c84849fbbf938e8dd011df39f781d4fbaa115f52ffd2bf29f",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/dtbo.img"
     },
     {
       "filename": "init_boot.img",
-      "filepath": "/full/pista/20261204/init_boot.img",
-      "sha1": "e57932745c01b5bdc94c08ca0c55effec5bea81a",
-      "sha256": "62d2dc5c8e8616ff84911693c058ba2eaeff6af86ef39cdba3c2e0f9cd15f029",
+      "filepath": "/full/pista/20261211/init_boot.img",
+      "sha1": "964464840d2e1d126d489f5606f955bca8790c6f",
+      "sha256": "2d4af305d07ea3631a7c5b82749c1c144f6ddb65c4562287afb39faa0f641245",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/init_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/init_boot.img"
     },
     {
       "filename": "recovery.img",
-      "filepath": "/full/pista/20261204/recovery.img",
-      "sha1": "c9aa6bd60e2d08133865cc83e0e527d8dc29c774",
-      "sha256": "63c8881e61ef880a52a635c673f47d9a09d6e0f9440676fedcc9e7d24afaa034",
+      "filepath": "/full/pista/20261211/recovery.img",
+      "sha1": "95259f8e170263e765128d0856afd35c571030d6",
+      "sha256": "6d08a435c0e4c7145a35a1417b84cefd2db630d7c2bcb9fd29d1d268b027137f",
       "size": 104857600,
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/recovery.img"
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/recovery.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/pista/20261204/super_empty.img",
+      "filepath": "/full/pista/20261211/super_empty.img",
       "sha1": "8a8d21aa0c60eea82f6bbf61e7aae48e304f3f2f",
       "sha256": "d5084b8fcf53545d2596d9f9d6102a93beb8c9c8feca07483e7ee10ce0a0aae7",
       "size": 5288,
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/pista/20261204/vbmeta.img",
-      "sha1": "5884677f855e25b90527cfed55d0650315cf9241",
-      "sha256": "c100a168fd7368b234243c55783f244fd76834b79a322de2fb7f15d1d171db0e",
+      "filepath": "/full/pista/20261211/vbmeta.img",
+      "sha1": "c5ee489322fe0b0f4a7120918ddc99b53abc47d2",
+      "sha256": "c41401ddfc00b02c9d138e8bdb0ccb80eb9866ff218f478dc529730c6aea0470",
       "size": 12288,
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/pista/20261204/vendor_boot.img",
-      "sha1": "36243f147ec11c665be7a03376fb0b955589d966",
-      "sha256": "3a27fbff58c536b461220fe5b6546572dfba6f1d971de0dad5a530fb6330eb65",
+      "filepath": "/full/pista/20261211/vendor_boot.img",
+      "sha1": "8bf707d323494a06f7037f6bd11aa9f170936f96",
+      "sha256": "70bc59a23b479eab3b4e2067764cf34f5f7a9315d5a3ba87ee51b7b0e8a62e23",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/pista/20261204/build-manifest.xml",
-      "sha1": "41a4211882c96879d541b2be758ccaddba7190aa",
-      "sha256": "ae78515fd6f13eb3da7815a6488fb8b8a6b642e37374f0e33c9353cf3144d44c",
-      "size": 306218,
-      "url": "https://mirrorbits.lineageos.org/full/pista/20261204/build-manifest.xml"
+      "filepath": "/full/pista/20261211/build-manifest.xml",
+      "sha1": "134bd2b72da88095857ab0ca33da314d0e5066b1",
+      "sha256": "75caaefa7e7987ed6985552262989ae4d4c802ca19a792ec5e77125fb3f68116",
+      "size": 306205,
+      "url": "https://mirrorbits.lineageos.org/full/pista/20261211/build-manifest.xml"
     }
   ],
   "type": "nightly",
