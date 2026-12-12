@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-05",
-  "datetime": 1796446442,
+  "date": "2026-12-12",
+  "datetime": 1797044051,
   "files": [
     {
-      "date": "2026-12-05",
-      "datetime": 1796446442,
-      "filename": "lineage-24.0-20261205-nightly-fogos-signed.zip",
-      "filepath": "/full/fogos/20261205/lineage-24.0-20261205-nightly-fogos-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-12",
+      "datetime": 1797044051,
+      "filename": "lineage-24.0-20261212-nightly-fogos-signed.zip",
+      "filepath": "/full/fogos/20261212/lineage-24.0-20261212-nightly-fogos-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4347:140639,payload.bin:4347:1290461628,payload_properties.txt:1290466033:156,apex_info.pb:1982:1444,care_map.pb:3473:827,metadata:69:679,metadata.pb:816:1118                        ",
-      "sha1": "5e95605b916fa10218e2a84f208af9ac9e0809ff",
-      "sha256": "d1d1d82ab32d77d5d7b2e36a0a8f101416deefb65880db5d5add4897687084db",
-      "size": 1290469180,
+      "ota_property_files": "payload_metadata.bin:4347:140639,payload.bin:4347:1291320399,payload_properties.txt:1291324804:156,apex_info.pb:1982:1444,care_map.pb:3473:827,metadata:69:679,metadata.pb:816:1118                        ",
+      "sha1": "33c13c886e38c0ed8c54f1a7edb740f5ceea77b5",
+      "sha256": "4449e497ab67b87517aee021c18abf3725457b94ee6b934a13d00061d23d9fb0",
+      "size": 1291327951,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/fogos/20261205/lineage-24.0-20261205-nightly-fogos-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/fogos/20261212/lineage-24.0-20261212-nightly-fogos-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/fogos/20261205/boot.img",
-      "sha1": "53d80bef86523bf1b9267b7a7e921fd518d48457",
-      "sha256": "150cb394417b2416da8a0e5573d0b833ec79c9f8b7242eb4bfcc7b264615d633",
+      "filepath": "/full/fogos/20261212/boot.img",
+      "sha1": "92c25517d299adc16b6c44c7b9c415688aac3b0d",
+      "sha256": "b8eec85f53b19d34e926caa12e245b6ed282ef5d67cb3b97f25f600be4b442de",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/fogos/20261205/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/fogos/20261212/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/fogos/20261205/dtbo.img",
-      "sha1": "13eea34406dd6044d570960147c649f55a00b91b",
-      "sha256": "ab0ff0f33cf9803e40c93f7bff75b4392869eba9501e448cf9733a51b545e98a",
+      "filepath": "/full/fogos/20261212/dtbo.img",
+      "sha1": "6f72c17ba3896ecd1e4bd288ac687242dbcfe918",
+      "sha256": "50526b8777ca675b4f1ae30ef2f81f01a77b2ee53e0990122519660539e49956",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/fogos/20261205/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/fogos/20261212/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/fogos/20261205/super_empty.img",
+      "filepath": "/full/fogos/20261212/super_empty.img",
       "sha1": "096e58c9c1a30b4a76e69606110e49cf3247eda4",
       "sha256": "8ef65ced3c18604e6d198839be9744ae0330776363d9ceeb3963beefb8bf4301",
       "size": 4976,
-      "url": "https://mirrorbits.lineageos.org/full/fogos/20261205/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/fogos/20261212/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/fogos/20261205/vbmeta.img",
-      "sha1": "c3e8df1298d1914c920616395081a17dc16aa553",
-      "sha256": "0e7230f6cada8ca6c852f9722da39dbb2dd2ab1dd26c634106dad3d589d1f7b3",
+      "filepath": "/full/fogos/20261212/vbmeta.img",
+      "sha1": "b82e28e95891fc6142a7947c9079ba81329c40d2",
+      "sha256": "5f97b50a842523d78758b17210816682d24689ec4d4416ed1d7eb24d9f2069d5",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/fogos/20261205/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/fogos/20261212/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/fogos/20261205/vendor_boot.img",
-      "sha1": "62cb60bf810990ec44e6c21e377d5c21a58f3034",
-      "sha256": "869b69b6de9ee34bb7b0d2886d4406a3dd8a7f3d385a4a4039e8870c47726881",
+      "filepath": "/full/fogos/20261212/vendor_boot.img",
+      "sha1": "477bd9060bb937dbcf79c67d384d4c359a5fad5f",
+      "sha256": "84bc5a407c2bca2101eaeeb46c1dd6c1d47d36aaf42bd1d9e4c3eba70fef320c",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/fogos/20261205/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/fogos/20261212/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/fogos/20261205/build-manifest.xml",
-      "sha1": "f9037f10e1392d840d6e6d6c232bf183008b9a76",
-      "sha256": "bd92d7c9b770424c76534b0f594f6e2cd7f115e4ba11fb9f7fd45fa56e4c035a",
-      "size": 305958,
-      "url": "https://mirrorbits.lineageos.org/full/fogos/20261205/build-manifest.xml"
+      "filepath": "/full/fogos/20261212/build-manifest.xml",
+      "sha1": "4fd272a54fbb488d9bf1e5777bdfe21aac6cc4cf",
+      "sha256": "fd67e8fd35cad409695daefa45ca2dab72ef4c621681e06e7e9fc4f6ede1dffd",
+      "size": 305945,
+      "url": "https://mirrorbits.lineageos.org/full/fogos/20261212/build-manifest.xml"
     }
   ],
   "type": "nightly",
