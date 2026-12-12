@@ -1,68 +1,52 @@
 {
-  "date": "2026-12-03",
-  "datetime": 1796273284,
+  "date": "2026-12-10",
+  "datetime": 1796885836,
   "files": [
     {
-      "date": "2026-12-03",
-      "datetime": 1796273284,
-      "filename": "lineage-22.2-20261203-nightly-quill-signed.zip",
-      "filepath": "/full/quill/20261203/lineage-22.2-20261203-nightly-quill-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-10",
+      "datetime": 1796885836,
+      "filename": "lineage-22.2-20261210-nightly-quill-signed.zip",
+      "filepath": "/full/quill/20261210/lineage-22.2-20261210-nightly-quill-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 35,
-      "ota_property_files": "payload_metadata.bin:3464:137424,payload.bin:3464:729548542,payload_properties.txt:729552064:155,apex_info.pb:1743:1115,care_map.pb:2905:512,metadata:69:674,metadata.pb:811:884                       ",
-      "sha1": "eea772e0a660c15d831be6090bc81d3ec354d155",
-      "sha256": "dfaeba56ea275c41f4e4879232df339d331fc075cc20af39b273d00fa5d7a971",
-      "size": 729555214,
+      "ota_property_files": "payload_metadata.bin:3464:137424,payload.bin:3464:729544017,payload_properties.txt:729547539:155,apex_info.pb:1743:1115,care_map.pb:2905:512,metadata:69:674,metadata.pb:811:884                       ",
+      "sha1": "b1cd749de394d4369fd0891fdf5337cc9dbeb88a",
+      "sha256": "1b52d90abc74f10effc2efa7d4be62c75c21bb858c73217cec4c16c031ea9c13",
+      "size": 729550689,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/quill/20261203/lineage-22.2-20261203-nightly-quill-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/quill/20261210/lineage-22.2-20261210-nightly-quill-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/quill/20261203/boot.img",
-      "sha1": "9382e0d287d8315982a4955874e49b699c8ef736",
-      "sha256": "9fa6342f630f567194b29f2436c53997f7b755747153b8e52783c389ceb343f4",
+      "filepath": "/full/quill/20261210/boot.img",
+      "sha1": "408709f6c040605ec330e99a7bbeb13ff1076caa",
+      "sha256": "ec5b0cbb91eea0941d9a03140999b67b8fe8e29db19d3004c4042dd3f41c3b6e",
       "size": 83886080,
-      "url": "https://mirrorbits.lineageos.org/full/quill/20261203/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/quill/20261210/boot.img"
     },
     {
       "filename": "recovery.img",
-      "filepath": "/full/quill/20261203/recovery.img",
-      "sha1": "a3ee226268d1758855744fa466b914f412386562",
-      "sha256": "4ec5b9cec23d102bf92fa38a566bcb2c4b488a3a767dde1ede19f81363ec7d4a",
+      "filepath": "/full/quill/20261210/recovery.img",
+      "sha1": "91b9b97214f5620f2ee798f468711d630d92cb1b",
+      "sha256": "f52831b0d6b3dfbc2618501da6dc0abe62f1a74709877bb4fe98c4e3bcf5f8db",
       "size": 66060288,
-      "url": "https://mirrorbits.lineageos.org/full/quill/20261203/recovery.img"
+      "url": "https://mirrorbits.lineageos.org/full/quill/20261210/recovery.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/quill/20261203/vbmeta.img",
+      "filepath": "/full/quill/20261210/vbmeta.img",
       "sha1": "035a08394fdbb182eca7c6865c19ff7a4d63fffb",
       "sha256": "49efb8ac4bf73c92d20f0ab6d784c343760d59918be3d4b1d45e812e3dcad3eb",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/quill/20261203/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/quill/20261210/vbmeta.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/quill/20261203/build-manifest.xml",
-      "sha1": "4b9a00ecc57548b674bccf70657f883f33fae5b6",
-      "sha256": "096bf103e5782928ae681d4005a471e7c64da6df533c78655e78697fa0a95d3f",
-      "size": 290395,
-      "url": "https://mirrorbits.lineageos.org/full/quill/20261203/build-manifest.xml"
-    },
-    {
-      "filename": "p2771_flash_package.txz",
-      "filepath": "/full/quill/20261203/p2771_flash_package.txz",
-      "sha1": "cae6626488277e43a2fc8e9c2531ea38dd0704f1",
-      "sha256": "952b94ae9bd5ffd1361e8fc134885f4fb14cf166b10b384c08cfb12df3a2e4dd",
-      "size": 33388724,
-      "url": "https://mirrorbits.lineageos.org/full/quill/20261203/p2771_flash_package.txz"
-    },
-    {
-      "filename": "p3636-p3509_flash_package.txz",
-      "filepath": "/full/quill/20261203/p3636-p3509_flash_package.txz",
-      "sha1": "acc04d60726ccf84b1dd178159461ca50eaa59da",
-      "sha256": "3bd7c5d91ea805fa0f32ef0cac8b149c11fccab67ecd28cb6290373d0e51a504",
-      "size": 33369268,
-      "url": "https://mirrorbits.lineageos.org/full/quill/20261203/p3636-p3509_flash_package.txz"
+      "filepath": "/full/quill/20261210/build-manifest.xml",
+      "sha1": "b6b6474a85854565c7b24ab34055c75fa2a4fc60",
+      "sha256": "af5061439caf047bb3ea5fa222492ce7a288ffb69c323046a146e9daed5d0c66",
+      "size": 290365,
+      "url": "https://mirrorbits.lineageos.org/full/quill/20261210/build-manifest.xml"
     }
   ],
   "type": "nightly",
