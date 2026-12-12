@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-03",
-  "datetime": 1796274562,
+  "date": "2026-12-10",
+  "datetime": 1796865032,
   "files": [
     {
-      "date": "2026-12-03",
-      "datetime": 1796274562,
-      "filename": "lineage-24.0-20261203-nightly-sunfish-signed.zip",
-      "filepath": "/full/sunfish/20261203/lineage-24.0-20261203-nightly-sunfish-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-10",
+      "datetime": 1796865032,
+      "filename": "lineage-24.0-20261210-nightly-sunfish-signed.zip",
+      "filepath": "/full/sunfish/20261210/lineage-24.0-20261210-nightly-sunfish-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4353:124240,payload.bin:4353:1229182310,payload_properties.txt:1229186721:156,apex_info.pb:1964:1498,care_map.pb:3509:797,metadata:69:675,metadata.pb:812:1104                        ",
-      "sha1": "2ab32f38589aeada455d2fbcfd9fb5f0719ec3ee",
-      "sha256": "e9a29ab2d9642c9f67c7b7dfcde7f1059a8455ca5920f27a672f0ec3a0fb97fe",
-      "size": 1229189868,
+      "ota_property_files": "payload_metadata.bin:4353:124240,payload.bin:4353:1229255468,payload_properties.txt:1229259879:156,apex_info.pb:1964:1498,care_map.pb:3509:797,metadata:69:675,metadata.pb:812:1104                        ",
+      "sha1": "215e182294c5aa19a22254e8d4811380a202acf1",
+      "sha256": "8730a04d103865222fbd80cd9ae41729cb778605d918010270a9b1b57a819e77",
+      "size": 1229263026,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261203/lineage-24.0-20261203-nightly-sunfish-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261210/lineage-24.0-20261210-nightly-sunfish-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/sunfish/20261203/boot.img",
-      "sha1": "d093b4f0b9a0107b5fe56da8a08fc31baf0f3080",
-      "sha256": "770c26a3a3277df0c2df9e98a8e61e1ae58ea571d736f66833fd1e4a3bb3857e",
+      "filepath": "/full/sunfish/20261210/boot.img",
+      "sha1": "792b5457fc2674d04454ce16425368ba4c584960",
+      "sha256": "1bfb308602dcb11f23b8b762141830a4b3eb27000a59b24b941304dd84a6c128",
       "size": 67108864,
-      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261203/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261210/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/sunfish/20261203/dtbo.img",
-      "sha1": "bbdd704fa447f2b92eee0ff7a958a0205a573646",
-      "sha256": "10d11c3022274995bdc0ad47ef37af54deb7c10633c75c2c6acddc771b4ebbcc",
+      "filepath": "/full/sunfish/20261210/dtbo.img",
+      "sha1": "100fe9d10f905e9712e22b88b82a0e6f8527c51b",
+      "sha256": "69a43eaf1779462681069155f38e5362dbbee16a6a1d83cff6a3199ba9e3fb1a",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261203/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261210/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/sunfish/20261203/super_empty.img",
+      "filepath": "/full/sunfish/20261210/super_empty.img",
       "sha1": "650537c380d2d16b3ead68eabaf1e20fef773ac9",
       "sha256": "11fcbda3c1136b37a4181a117ccbbc19b944d83a5b1f2bcb83d04ee88f2b59ae",
       "size": 4848,
-      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261203/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261210/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/sunfish/20261203/vbmeta.img",
-      "sha1": "b38a76916f86a291d95d69c3c6160ade0da44a74",
-      "sha256": "46880a8f9dc06f4f5c48a7a6f1b558b3921133ae3b8eb7671ced1805413e114e",
+      "filepath": "/full/sunfish/20261210/vbmeta.img",
+      "sha1": "aae859fc2cca6e64e968402c72891cb535960546",
+      "sha256": "d41be2eadddca6535695203e45a2a0d4cdf25556b2635bff74ea3226007f71dc",
       "size": 4096,
-      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261203/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261210/vbmeta.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/sunfish/20261203/build-manifest.xml",
-      "sha1": "b45fc73af303bd0dbc6b0479fbe98f614b806521",
-      "sha256": "eafd249b739c4c9c7c3083262f5384a487ad729884769112c4fabe64fb0011ff",
-      "size": 305216,
-      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261203/build-manifest.xml"
+      "filepath": "/full/sunfish/20261210/build-manifest.xml",
+      "sha1": "c6bee1d51a2cf5ccd401ff9393cd78beb5cebdd9",
+      "sha256": "f00dbd8b851e9995cc2b222fa553ddae4f34100c51ec67f2e82284539e4ab3c4",
+      "size": 305203,
+      "url": "https://mirrorbits.lineageos.org/full/sunfish/20261210/build-manifest.xml"
     }
   ],
   "type": "nightly",
