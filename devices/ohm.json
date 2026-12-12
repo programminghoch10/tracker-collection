@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-05",
-  "datetime": 1796434304,
+  "date": "2026-12-12",
+  "datetime": 1797046513,
   "files": [
     {
-      "date": "2026-12-05",
-      "datetime": 1796434304,
-      "filename": "lineage-24.0-20261205-nightly-ohm-signed.zip",
-      "filepath": "/full/ohm/20261205/lineage-24.0-20261205-nightly-ohm-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-12",
+      "datetime": 1797046513,
+      "filename": "lineage-24.0-20261212-nightly-ohm-signed.zip",
+      "filepath": "/full/ohm/20261212/lineage-24.0-20261212-nightly-ohm-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4678:50050,payload.bin:4678:588083469,payload_properties.txt:588088205:154,apex_info.pb:2123:1409,care_map.pb:3579:1052,metadata:69:653,metadata.pb:790:1285                      ",
-      "sha1": "8bc98c89d8bf261074e7024b8c8b14df2e554da1",
-      "sha256": "c236dd545fa2561a59c6c88eb2e64add302e2c081a9a63f7128214cbd56334f3",
-      "size": 588091350,
+      "ota_property_files": "payload_metadata.bin:4678:49989,payload.bin:4678:588502311,payload_properties.txt:588507047:154,apex_info.pb:2123:1409,care_map.pb:3579:1052,metadata:69:653,metadata.pb:790:1285                      ",
+      "sha1": "b640e317e30ff402c93ba150d3a82eb97004ccc6",
+      "sha256": "d279a9d02ef1cf54b9e13c360201b8032cf3622e853a5e3cc1a94f688182caf0",
+      "size": 588510192,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/ohm/20261205/lineage-24.0-20261205-nightly-ohm-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/ohm/20261212/lineage-24.0-20261212-nightly-ohm-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/ohm/20261205/boot.img",
-      "sha1": "e592576f53c993c429e5dd0e3491ec63ad8a31a4",
-      "sha256": "0899760d2e4e7539db946b543d819a245ed0bc494f4fd658d30d54aaf1e07a5d",
+      "filepath": "/full/ohm/20261212/boot.img",
+      "sha1": "e3d9997bd3d89d81ff1bb50bc0e814858ff93d7a",
+      "sha256": "d674505d68a8c9ba768a583fd31f6e69d546f9972582e93f7ec5db66203a27ea",
       "size": 67108864,
-      "url": "https://mirrorbits.lineageos.org/full/ohm/20261205/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/ohm/20261212/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/ohm/20261205/dtbo.img",
-      "sha1": "0a2c68dcde8aafcce2011345db466231359c57a2",
-      "sha256": "f0f06a87d09ac8262800be61f8f0ba289473df7d68c1884004d489daa1b9a5e5",
+      "filepath": "/full/ohm/20261212/dtbo.img",
+      "sha1": "23f58933e64f57b6b5fe71f4c90038f5d3338d0b",
+      "sha256": "f37d6c68d4468918285c9658e7adfcd28241687fdf09ec774088c1d539e92ec3",
       "size": 2097152,
-      "url": "https://mirrorbits.lineageos.org/full/ohm/20261205/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/ohm/20261212/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/ohm/20261205/super_empty.img",
+      "filepath": "/full/ohm/20261212/super_empty.img",
       "sha1": "563befd6d59d08c5cebff74d36f2aa7ef647f091",
       "sha256": "7f94eaf258d04e91bf9a24645cf5e015d93880d956adda60de30e7f7e3df7f58",
       "size": 5392,
-      "url": "https://mirrorbits.lineageos.org/full/ohm/20261205/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/ohm/20261212/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/ohm/20261205/vbmeta.img",
-      "sha1": "fb3c67c18edca62fb38097c62be3b814e961cf9f",
-      "sha256": "d9fcb54a360881d2e61a24351cfa96d93ec31b87b15452a92144fbbfd69c027f",
+      "filepath": "/full/ohm/20261212/vbmeta.img",
+      "sha1": "bdf26e671e49e04f1557af156c306c748e9bd42b",
+      "sha256": "9a55d6294f643d4e5187c906d566ac9b8c9e1aa9f6e9b40cef880d69639c820f",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/ohm/20261205/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/ohm/20261212/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/ohm/20261205/vendor_boot.img",
-      "sha1": "34bf0f746c65333b67d4756e0e516abefd6181c7",
-      "sha256": "4de53d69ce981ed731a5a43120e790f7a94a335f2da604d7f61bc2842fd18c53",
+      "filepath": "/full/ohm/20261212/vendor_boot.img",
+      "sha1": "86de9577758c8b3cb79ea1edc4d2e905a4e8e646",
+      "sha256": "a9a91066588a66a0aa31222b3b3d76023580d5c6febea3549e2a618ecb8dda4e",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/ohm/20261205/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/ohm/20261212/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/ohm/20261205/build-manifest.xml",
-      "sha1": "dbc81eae2c604a4a1f5759ef58d295b342dd09bd",
-      "sha256": "748fd071f558629c455fd7a44b4f598c68fd9eaa74a965e5d2573105e388fac9",
-      "size": 313752,
-      "url": "https://mirrorbits.lineageos.org/full/ohm/20261205/build-manifest.xml"
+      "filepath": "/full/ohm/20261212/build-manifest.xml",
+      "sha1": "df7504ee0c591c2bb14bbfa53b268e75edcd12ed",
+      "sha256": "e448303b8421502f77538d7d46fce2e664fa855a1283d359ee3c4313b5508b17",
+      "size": 313739,
+      "url": "https://mirrorbits.lineageos.org/full/ohm/20261212/build-manifest.xml"
     }
   ],
   "type": "nightly",
