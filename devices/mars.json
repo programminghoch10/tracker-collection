@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-09",
-  "datetime": 1796784406,
+  "date": "2026-12-13",
+  "datetime": 1797182233,
   "files": [
     {
-      "date": "2026-12-09",
-      "datetime": 1796784406,
-      "filename": "lineage-23.2-20261209-nightly-mars-signed.zip",
-      "filepath": "/full/mars/20261209/lineage-23.2-20261209-nightly-mars-signed.zip",
+      "date": "2026-12-13",
+      "datetime": 1797182233,
+      "filename": "lineage-24.0-20261213-nightly-mars-signed.zip",
+      "filepath": "/full/mars/20261213/lineage-24.0-20261213-nightly-mars-signed.zip",
       "os_patch_level": "2026-12-01",
-      "os_sdk_level": 36,
-      "ota_property_files": "payload_metadata.bin:4568:169090,payload.bin:4568:1728122015,payload_properties.txt:1728126641:156,apex_info.pb:2093:1279,care_map.pb:3419:1102,metadata:69:681,metadata.pb:818:1227                        ",
-      "sha1": "54cb38b438e6c3f50bc69c3ce860210c73f891f2",
-      "sha256": "eaf66e87d3b5f610fb2331ef3eaa8a9637d4a8c7c7422b9b996efe1723e57d46",
-      "size": 1728129788,
+      "os_sdk_level": 37,
+      "ota_property_files": "payload_metadata.bin:4701:171109,payload.bin:4701:1765224283,payload_properties.txt:1765229042:156,apex_info.pb:2092:1414,care_map.pb:3553:1101,metadata:69:681,metadata.pb:818:1226                        ",
+      "sha1": "8d0860f2b190bcd08f6d173f7670ee7e9ab573e0",
+      "sha256": "ff8e86bcdd4d55364b3a238f72f860245dd7067fcf50fb0d5603676b36ddc175",
+      "size": 1765232189,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/mars/20261209/lineage-23.2-20261209-nightly-mars-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/mars/20261213/lineage-24.0-20261213-nightly-mars-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/mars/20261209/boot.img",
-      "sha1": "cc322b759a00384b2c464bb49a02438574c2f35f",
-      "sha256": "77a99d1e5cd33d365455ca511df46215b7f27aaf4c3fab71058c703a24134a6c",
+      "filepath": "/full/mars/20261213/boot.img",
+      "sha1": "d067556e5f4a68d0598a2b406b2b968084b66f7c",
+      "sha256": "a8943c3cab453c5a897b26334b47228fe4f3290ca6b1cfc6f91efe082b2f87fa",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/mars/20261209/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/mars/20261213/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/mars/20261209/dtbo.img",
-      "sha1": "3746e051ee4878ac5ce31620f79245680cc2c5b2",
-      "sha256": "b77f5ab4771a05cb1d88ec04a01134985e5dadf8a2d17dfb4536b00638709e8e",
+      "filepath": "/full/mars/20261213/dtbo.img",
+      "sha1": "40b790dad30ae0adbb8cc1c24bcbd761b955dbd3",
+      "sha256": "d2765b20d221b745a1cf2ee7fdebefb9f33e3252372e6042587d15a756d9ed2b",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/mars/20261209/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/mars/20261213/dtbo.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/mars/20261209/vbmeta.img",
-      "sha1": "f55e84da98dee023a20a5a12b45df28035666b04",
-      "sha256": "2c827ce3bdf7a99276f90ba1ae778482e73a7784145ae383fa35cdf75cd94c4a",
+      "filepath": "/full/mars/20261213/vbmeta.img",
+      "sha1": "0f25b833ef24bd86ff596250a49974f07792e643",
+      "sha256": "eb5331e57e78eab0cc2ea5169236912f762acb9dd439e3d1f5241995988cfe98",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/mars/20261209/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/mars/20261213/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/mars/20261209/vendor_boot.img",
-      "sha1": "d9272a8f2cf327c6f201a6f8c4f2e1a77c057a1d",
-      "sha256": "1b28bfae8d8ecdcffad4ac44bd876af5d1fced84800bc15bde62d16910ba05a0",
+      "filepath": "/full/mars/20261213/vendor_boot.img",
+      "sha1": "270cd32de1a69620715807cb244a234d41fb0981",
+      "sha256": "fcd7df7f3fc64c3ac56d7de0e2dd9923159c2a879eafcb71fdf273e1f9a51ffc",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/mars/20261209/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/mars/20261213/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/mars/20261209/build-manifest.xml",
-      "sha1": "07d53548f46f9731d003ab31ec9784f7e9fa0ad1",
-      "sha256": "51ad814404d8807944330b684ed1b9b60c34accee31c6dd85e99b9f3b002fcef",
-      "size": 285556,
-      "url": "https://mirrorbits.lineageos.org/full/mars/20261209/build-manifest.xml"
+      "filepath": "/full/mars/20261213/build-manifest.xml",
+      "sha1": "79c694eea785257c67a7b22f4f01bf278af88817",
+      "sha256": "c3f7c70ab57a766c1b4d11a42e135ce083fe1661ac3513bd255ed4655183ddb7",
+      "size": 305625,
+      "url": "https://mirrorbits.lineageos.org/full/mars/20261213/build-manifest.xml"
     }
   ],
   "type": "nightly",
-  "version": "23.2"
+  "version": "24.0"
 }
