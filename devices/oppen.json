@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-07",
-  "datetime": 1796615642,
+  "date": "2026-12-14",
+  "datetime": 1797222450,
   "files": [
     {
-      "date": "2026-12-07",
-      "datetime": 1796615642,
-      "filename": "lineage-24.0-20261207-nightly-oppen-signed.zip",
-      "filepath": "/full/oppen/20261207/lineage-24.0-20261207-nightly-oppen-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-14",
+      "datetime": 1797222450,
+      "filename": "lineage-24.0-20261214-nightly-oppen-signed.zip",
+      "filepath": "/full/oppen/20261214/lineage-24.0-20261214-nightly-oppen-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4820:50053,payload.bin:4820:588513830,payload_properties.txt:588518708:154,apex_info.pb:2212:1409,care_map.pb:3668:1105,metadata:69:662,metadata.pb:799:1365                      ",
-      "sha1": "90df398af1bc9f7eab235bdf478f8c647294ecaa",
-      "sha256": "01b09aaceca3b9c92024fa28b00c40739b98831e70a09a53257b2bfaa72f8c4f",
-      "size": 588521853,
+      "ota_property_files": "payload_metadata.bin:4820:49990,payload.bin:4820:588926117,payload_properties.txt:588930995:154,apex_info.pb:2212:1409,care_map.pb:3668:1105,metadata:69:662,metadata.pb:799:1365                      ",
+      "sha1": "7ace443c9aa5d71538d7d53f54cd13bb63f67072",
+      "sha256": "be9c71aaf693d083a085ac287ae5c70ad1da43ca3079718b512420c153680e54",
+      "size": 588934140,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/oppen/20261207/lineage-24.0-20261207-nightly-oppen-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/oppen/20261214/lineage-24.0-20261214-nightly-oppen-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/oppen/20261207/boot.img",
-      "sha1": "37f8d3fb956f8dd9a3f948e690c3d2e5293b9456",
-      "sha256": "2cc7dacc29bbecfb2cba7e25cb64792563e09702e62d4e0553bb382fcb91fe5e",
+      "filepath": "/full/oppen/20261214/boot.img",
+      "sha1": "aa96653160ad3ebf92ab9bd06d30c86c5fae76c8",
+      "sha256": "b67dc2be7640cbcc12d85d181044bd43383c3f0a3a463f43e60a13b80105793c",
       "size": 67108864,
-      "url": "https://mirrorbits.lineageos.org/full/oppen/20261207/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/oppen/20261214/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/oppen/20261207/dtbo.img",
-      "sha1": "19fc8cfe0cdd39a674a2f1a28eefc129de52248e",
-      "sha256": "2a0e4a246bc4cb596350bf4b62427a16ca0f1923db1a9b4abb4e5aeaef5232dc",
+      "filepath": "/full/oppen/20261214/dtbo.img",
+      "sha1": "109dd68661baa944494883e43895bb6a70790559",
+      "sha256": "8f9cd5dbfe1fda688d192aab90ee0eab0629ad8b5082fb39854dbc804227c01e",
       "size": 2097152,
-      "url": "https://mirrorbits.lineageos.org/full/oppen/20261207/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/oppen/20261214/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/oppen/20261207/super_empty.img",
+      "filepath": "/full/oppen/20261214/super_empty.img",
       "sha1": "563befd6d59d08c5cebff74d36f2aa7ef647f091",
       "sha256": "7f94eaf258d04e91bf9a24645cf5e015d93880d956adda60de30e7f7e3df7f58",
       "size": 5392,
-      "url": "https://mirrorbits.lineageos.org/full/oppen/20261207/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/oppen/20261214/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/oppen/20261207/vbmeta.img",
-      "sha1": "c9df19a4ae549aceaa82276606c93fab66b0a7da",
-      "sha256": "7671cd74f123618205fd8dc71daf30bf0dcda60dfbbb2cbd0194f6dd0ec65c76",
+      "filepath": "/full/oppen/20261214/vbmeta.img",
+      "sha1": "35a2991de46d9a192fa3c0389a2257cafe95f804",
+      "sha256": "f32bba2a1fc7d908e8208e78f91a3d459afeff9324744cf93aab7fb828c6a393",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/oppen/20261207/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/oppen/20261214/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/oppen/20261207/vendor_boot.img",
-      "sha1": "cd1d91f53995eae2ccd106d931a40f0ca6241127",
-      "sha256": "53bfa6464d014e0a2a8b4d0ea7904858d042b4ebf45d0e556dd01995db146693",
+      "filepath": "/full/oppen/20261214/vendor_boot.img",
+      "sha1": "227d1568eb64d8cc587d4e11fec0d9e332db7dc5",
+      "sha256": "694f6fc9a5a70fc1618347497e28d36a97b06e3586f5b405f3e36954c4a1df41",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/oppen/20261207/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/oppen/20261214/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/oppen/20261207/build-manifest.xml",
-      "sha1": "276e7e1c8581c602d4d91ab7114c4858f8f00369",
-      "sha256": "8d930fec12eb1e816205e64325661279347b46d3fde22b5f78d578b3c4eeebb8",
-      "size": 314008,
-      "url": "https://mirrorbits.lineageos.org/full/oppen/20261207/build-manifest.xml"
+      "filepath": "/full/oppen/20261214/build-manifest.xml",
+      "sha1": "af060ee57bc2dd847f54413780be924131e5190e",
+      "sha256": "ad72c4f36e4f2af40464fa17f119ae78bd1626a66dcdfed834cbe0cc15263b16",
+      "size": 313943,
+      "url": "https://mirrorbits.lineageos.org/full/oppen/20261214/build-manifest.xml"
     }
   ],
   "type": "nightly",
