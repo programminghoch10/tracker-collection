@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-07",
-  "datetime": 1796601723,
+  "date": "2026-12-14",
+  "datetime": 1797217309,
   "files": [
     {
-      "date": "2026-12-07",
-      "datetime": 1796601723,
-      "filename": "lineage-24.0-20261207-nightly-oscaro-signed.zip",
-      "filepath": "/full/oscaro/20261207/lineage-24.0-20261207-nightly-oscaro-signed.zip",
-      "os_patch_level": "2026-11-01",
+      "date": "2026-12-14",
+      "datetime": 1797217309,
+      "filename": "lineage-24.0-20261214-nightly-oscaro-signed.zip",
+      "filepath": "/full/oscaro/20261214/lineage-24.0-20261214-nightly-oscaro-signed.zip",
+      "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4782:156671,payload.bin:4782:1641263040,payload_properties.txt:1641267880:156,apex_info.pb:2168:1414,care_map.pb:3629:1106,metadata:69:690,metadata.pb:827:1293                        ",
-      "sha1": "5ad8eec3222359c33088820ba1354f5f0aca2c7d",
-      "sha256": "d0062470f93e680b8be33f222da536d9559095fd0031ba45d0b335d98a0117cd",
-      "size": 1641271027,
+      "ota_property_files": "payload_metadata.bin:4782:156670,payload.bin:4782:1641940968,payload_properties.txt:1641945808:156,apex_info.pb:2168:1414,care_map.pb:3629:1106,metadata:69:690,metadata.pb:827:1293                        ",
+      "sha1": "dc2c4bf5fa3cb3b242f7c73fa553a0db0946285c",
+      "sha256": "d633ccfad4638bbd130f62b3d7e138a2c23eeacbb3326b8f21563ba805c39b65",
+      "size": 1641948955,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261207/lineage-24.0-20261207-nightly-oscaro-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261214/lineage-24.0-20261214-nightly-oscaro-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/oscaro/20261207/boot.img",
-      "sha1": "2ec30f80108250468cbe24e651c5d39608a2314c",
-      "sha256": "f2877b0f9dcd7acbd6ddb6f45832aa1d666d5a8d2e2d6f4d9fd5f7ffbfdd9336",
+      "filepath": "/full/oscaro/20261214/boot.img",
+      "sha1": "d11fc73548118578a2dddca22f129daceacfa81a",
+      "sha256": "e8ad33aee4ea5b163799e561d8285ccbd801c38641d448aa97c2f44f780e76be",
       "size": 167772160,
-      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261207/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261214/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/oscaro/20261207/dtbo.img",
-      "sha1": "4de97dbea11685a498ff01dfb13cdadbcc927a92",
-      "sha256": "737e4f1b12db68a025269b57cbe9b9bf0d6d060a39dd544d986e210883413487",
+      "filepath": "/full/oscaro/20261214/dtbo.img",
+      "sha1": "cbcf60ec4891ba0bcffd6632bcef9050acb9fccb",
+      "sha256": "8aa7d9bfe6031313b04379f048a4161650112387160f29648bf0dc597286aa2b",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261207/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261214/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/oscaro/20261207/super_empty.img",
+      "filepath": "/full/oscaro/20261214/super_empty.img",
       "sha1": "9fd75a4351102d52a45b8e84d7cac1c847d584a5",
       "sha256": "bfe0ca831318647ea06fbdbc56732d01ac1ffddb6d7ec8dacfb64158ad92052d",
       "size": 5184,
-      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261207/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261214/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/oscaro/20261207/vbmeta.img",
-      "sha1": "7f7da2897110ea58af5c1e72e94c2540b4b58d6d",
-      "sha256": "3fb3366846868c0bdc89a81f70b0da416e4d7c64e693228480ccd978e6876570",
+      "filepath": "/full/oscaro/20261214/vbmeta.img",
+      "sha1": "418e09106339eade9254354cb78952bb6891e2ae",
+      "sha256": "5af75a1f739106c2aa47ca6ad41c9f6f9cf40295f1e62024cc684d13e2319a2c",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261207/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261214/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/oscaro/20261207/vendor_boot.img",
-      "sha1": "805fb89ba8bf3a7c909dc53a4bcf0ee46ca4ff5b",
-      "sha256": "a9e6017ffb25a59447eb25847055c6d7bcc59c2d6e3853a5f0be64d64e1a1787",
+      "filepath": "/full/oscaro/20261214/vendor_boot.img",
+      "sha1": "b746789a1c7c9e8dca741646b4447dd7a9f02f64",
+      "sha256": "ccfbdd89eb9fd5b6604d1c3e4f5d7dd508190f8ccddf47e7e7adfe84ee7261d9",
       "size": 167772160,
-      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261207/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261214/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/oscaro/20261207/build-manifest.xml",
-      "sha1": "8876d561448a17e26117f3f0665a983247993823",
-      "sha256": "ab3e1473a20253ac66cfaa2f7739355c7b38b3f299b7f77791396d4f7973cda1",
-      "size": 305698,
-      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261207/build-manifest.xml"
+      "filepath": "/full/oscaro/20261214/build-manifest.xml",
+      "sha1": "df197c22b232845c506519108dfe2a650ab2259d",
+      "sha256": "d786835c9c8324b881601155655ef9427e3f6a790cc8258513030ef1e7bdc37b",
+      "size": 305633,
+      "url": "https://mirrorbits.lineageos.org/full/oscaro/20261214/build-manifest.xml"
     }
   ],
   "type": "nightly",
