@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-13",
-  "datetime": 1797182194,
+  "date": "2026-12-19",
+  "datetime": 1797651631,
   "files": [
     {
-      "date": "2026-12-13",
-      "datetime": 1797182194,
-      "filename": "lineage-24.0-20261213-nightly-renoir-signed.zip",
-      "filepath": "/full/renoir/20261213/lineage-24.0-20261213-nightly-renoir-signed.zip",
+      "date": "2026-12-19",
+      "datetime": 1797651631,
+      "filename": "lineage-24.0-20261219-nightly-renoir-signed.zip",
+      "filepath": "/full/renoir/20261219/lineage-24.0-20261219-nightly-renoir-signed.zip",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4775:161361,payload.bin:4775:1544892975,payload_properties.txt:1544897808:156,apex_info.pb:2142:1414,care_map.pb:3603:1125,metadata:69:687,metadata.pb:824:1270                        ",
-      "sha1": "e3c548514d4eebdc0a354306172daec8db62c1b6",
-      "sha256": "22cf55e65ce58d56930b11d3f4e40b41333a4ba86ec8568755ddd69deaacc424",
-      "size": 1544900955,
+      "ota_property_files": "payload_metadata.bin:4775:161356,payload.bin:4775:1544689314,payload_properties.txt:1544694147:156,apex_info.pb:2142:1414,care_map.pb:3603:1125,metadata:69:687,metadata.pb:824:1270                        ",
+      "sha1": "5a9b79e50a31b4c88b334d4e9817f188876610e4",
+      "sha256": "38fe9b5a02411781511318a438f9233ba3e793539c9e694eab789411cce6b690",
+      "size": 1544697294,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/renoir/20261213/lineage-24.0-20261213-nightly-renoir-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/renoir/20261219/lineage-24.0-20261219-nightly-renoir-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/renoir/20261213/boot.img",
-      "sha1": "596cc271ecad53a3ea0087e1bf69841ae558490c",
-      "sha256": "9326bd74197fe3c25ddf37e05289def5e805bb312a005bd8787c8560fee7b5da",
+      "filepath": "/full/renoir/20261219/boot.img",
+      "sha1": "db385e4b8acb1e1b2652d7f85abb3df8549163fa",
+      "sha256": "e31e697c20ff598a3a90e8ca7ee2d580dd5c59c277bb5cc5e07e21cf255351cf",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/renoir/20261213/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/renoir/20261219/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/renoir/20261213/dtbo.img",
-      "sha1": "4ba2cc545940768cc6d7967165b3ae1c0b85db3f",
-      "sha256": "c3c42d6d5db893dfc7f8167a05aeb76ea0242b2ac5a2851b52302f1e94c0ef9b",
+      "filepath": "/full/renoir/20261219/dtbo.img",
+      "sha1": "fd4ebe3c05bf9faff4d14c51cc71e0f6f99c05ea",
+      "sha256": "cfdb8aa1605b7d88ac9c73613c550378e5f408fde9812833809d7d2c85490be7",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/renoir/20261213/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/renoir/20261219/dtbo.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/renoir/20261213/vbmeta.img",
-      "sha1": "ca30c5a3610e5779fcbd72de14a99e63b0e9faed",
-      "sha256": "1dfec37bf95b78f711667daa54591ba368076bb64f12e24867b04bb6ca2c1da2",
+      "filepath": "/full/renoir/20261219/vbmeta.img",
+      "sha1": "e0ae93c1ffbeac6bc9c66252e5bddcf974de966f",
+      "sha256": "4292e06d5693e82222a7d911bd018c6d86eb524907b94203c228a90eee4851a9",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/renoir/20261213/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/renoir/20261219/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/renoir/20261213/vendor_boot.img",
-      "sha1": "7e44f67786b581ff34d74ff502fb6cc4976b456f",
-      "sha256": "fc003d8e90744a25eb0b83f6e9b22ae909202f9052591c36720fb45551aa5c5d",
+      "filepath": "/full/renoir/20261219/vendor_boot.img",
+      "sha1": "bd7eb1327f0193ede3faf4aadc2707fa414f1fdd",
+      "sha256": "d87051fde798269834ecae99c872521e20e49d223b834065b1d27104234c46cb",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/renoir/20261213/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/renoir/20261219/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/renoir/20261213/build-manifest.xml",
-      "sha1": "146fabc76ed2cb4429ca44a3e116372fe5aa281b",
-      "sha256": "0182fd37c4730ab2ba14da83aa7f6e534901786fe980303189fe183325c23445",
+      "filepath": "/full/renoir/20261219/build-manifest.xml",
+      "sha1": "57176cc1a8cdc1e99fefae1a12f51c03023343d9",
+      "sha256": "3fa69de4d90ca75acd22587d441fbbb433e997c8ffc2159f5de6f269177a077c",
       "size": 305629,
-      "url": "https://mirrorbits.lineageos.org/full/renoir/20261213/build-manifest.xml"
+      "url": "https://mirrorbits.lineageos.org/full/renoir/20261219/build-manifest.xml"
     }
   ],
   "type": "nightly",
