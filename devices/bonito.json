@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-13",
-  "datetime": 1797162213,
+  "date": "2026-12-19",
+  "datetime": 1797679172,
   "files": [
     {
-      "date": "2026-12-13",
-      "datetime": 1797162213,
-      "filename": "lineage-22.2-20261213-nightly-bonito-signed.zip",
-      "filepath": "/full/bonito/20261213/lineage-22.2-20261213-nightly-bonito-signed.zip",
+      "date": "2026-12-19",
+      "datetime": 1797679172,
+      "filename": "lineage-22.2-20261219-nightly-bonito-signed.zip",
+      "filepath": "/full/bonito/20261219/lineage-22.2-20261219-nightly-bonito-signed.zip",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 35,
-      "ota_property_files": "payload_metadata.bin:3947:115315,payload.bin:3947:1129466411,payload_properties.txt:1129470416:156,apex_info.pb:1903:1191,care_map.pb:3141:759,metadata:69:668,metadata.pb:805:1050                        ",
-      "sha1": "a7f39f1fd0fcc18f52c704ccc2c0fcdf4c5a7892",
-      "sha256": "9b3997be294207d1dd26df7c7d69d4e10682fb6e17fcddb1c9c51cc3f43ff054",
-      "size": 1129473567,
+      "ota_property_files": "payload_metadata.bin:3947:115319,payload.bin:3947:1129339209,payload_properties.txt:1129343214:156,apex_info.pb:1903:1191,care_map.pb:3141:759,metadata:69:668,metadata.pb:805:1050                        ",
+      "sha1": "631b4f2d42e7c606492f50682682a32e6801c9af",
+      "sha256": "c61adb2ed47312048ae534ec9c5b132e3ec0240bed3650cc81e1ca630a122d61",
+      "size": 1129346365,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/bonito/20261213/lineage-22.2-20261213-nightly-bonito-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/bonito/20261219/lineage-22.2-20261219-nightly-bonito-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/bonito/20261213/boot.img",
-      "sha1": "0dcdcd4b70953134526ebbae7c6633b5e7f1e4b2",
-      "sha256": "2a5abd364d758f6884568b1e0b4717beb96bba53cc68e9a1e1aa738bad17404a",
+      "filepath": "/full/bonito/20261219/boot.img",
+      "sha1": "fb97e1dec43f747ab6e981c9888d2f036df5c475",
+      "sha256": "bfee71f8b2a318f28513f0bce1e2b9d51dcc36cd6f8928d8f84b83bbd71f3912",
       "size": 67108864,
-      "url": "https://mirrorbits.lineageos.org/full/bonito/20261213/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/bonito/20261219/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/bonito/20261213/dtbo.img",
-      "sha1": "3f2b1da2b7c141787f0f7195f99f4e4c90b7c2ac",
-      "sha256": "a058486452498c77da275b88e17a934881bf48681689721e2aa5419685383060",
+      "filepath": "/full/bonito/20261219/dtbo.img",
+      "sha1": "6801a4ad40718b85c3be4f879cd6ea25e21b2e2f",
+      "sha256": "881ddd36ec5bc381f3841161a42b10c66ae4906912baf2630ce5e9aecb361a5c",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/bonito/20261213/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/bonito/20261219/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/bonito/20261213/super_empty.img",
+      "filepath": "/full/bonito/20261219/super_empty.img",
       "sha1": "63bc61d1abc09a2bdc1b1ba606411f889f3facba",
       "sha256": "62024718661d2d02841a0ffc84e63ad815e60a4b3090ffe26e4c70abfab3197b",
       "size": 4656,
-      "url": "https://mirrorbits.lineageos.org/full/bonito/20261213/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/bonito/20261219/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/bonito/20261213/vbmeta.img",
-      "sha1": "5606650ade3238553fbec5a2eaffb8143d87213c",
-      "sha256": "f8e847efccaf03da0776e12b0964054d8a92819c4b586fb00931abeddef81a27",
+      "filepath": "/full/bonito/20261219/vbmeta.img",
+      "sha1": "9ddf432808989000b8845386dcf2b0a275a2d402",
+      "sha256": "f4f4aaf3c8ea8925bc6ba04274b7efc24b1a8476fec4e2162f4f501f57815928",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/bonito/20261213/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/bonito/20261219/vbmeta.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/bonito/20261213/build-manifest.xml",
-      "sha1": "3249b777fc5e1d9f8e846444231bb5d4e9fd974b",
-      "sha256": "69ccd3440b1d443cd2ef6f05f04503a49bcd88ffb13cf5ac9ce8fb7414e91f10",
+      "filepath": "/full/bonito/20261219/build-manifest.xml",
+      "sha1": "8cfd9e775c8c17a6a365a83dff7b1c9aa0b5fc54",
+      "sha256": "d570b52945dc33e68637fa92951277605406b993640d88e893bfaabe1b067a53",
       "size": 284095,
-      "url": "https://mirrorbits.lineageos.org/full/bonito/20261213/build-manifest.xml"
+      "url": "https://mirrorbits.lineageos.org/full/bonito/20261219/build-manifest.xml"
     }
   ],
   "type": "nightly",
