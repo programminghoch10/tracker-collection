@@ -1,68 +1,68 @@
 {
-  "date": "2026-12-13",
-  "datetime": 1797126062,
+  "date": "2026-12-20",
+  "datetime": 1797733323,
   "files": [
     {
-      "date": "2026-12-13",
-      "datetime": 1797126062,
-      "filename": "lineage-24.0-20261213-nightly-nabu-signed.zip",
-      "filepath": "/full/nabu/20261213/lineage-24.0-20261213-nightly-nabu-signed.zip",
+      "date": "2026-12-20",
+      "datetime": 1797733323,
+      "filename": "lineage-24.0-20261220-nightly-nabu-signed.zip",
+      "filepath": "/full/nabu/20261220/lineage-24.0-20261220-nightly-nabu-signed.zip",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4384:120161,payload.bin:4384:1365710261,payload_properties.txt:1365714703:156,apex_info.pb:1981:1372,care_map.pb:3400:937,metadata:69:680,metadata.pb:817:1116                        ",
-      "sha1": "cde9b5ff94970bcf6c3dd1f5641fb7c572f19e34",
-      "sha256": "e147cf13e312bb78bdd95faae92faaa32ad3e90ff5715ca93d63f5c92462f6e6",
-      "size": 1365717850,
+      "ota_property_files": "payload_metadata.bin:4384:120159,payload.bin:4384:1366023614,payload_properties.txt:1366028056:156,apex_info.pb:1981:1372,care_map.pb:3400:937,metadata:69:680,metadata.pb:817:1116                        ",
+      "sha1": "86f3c00a59b6ddf6569593d055c4bfde254fe32c",
+      "sha256": "3c0d590461eb785b69b0153ed4dd6592e5dc10fbe0c85afd0bed0bb5f682a0fe",
+      "size": 1366031203,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/nabu/20261213/lineage-24.0-20261213-nightly-nabu-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/nabu/20261220/lineage-24.0-20261220-nightly-nabu-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/nabu/20261213/boot.img",
-      "sha1": "97c59aeb089069b24b6d70ec40815d97dd5aec2d",
-      "sha256": "203a60365778822f3e8f5d4ddced8cdb71cf99cc53c124a8a445ab0f37736c2f",
+      "filepath": "/full/nabu/20261220/boot.img",
+      "sha1": "fea9de5e9271d4680e544bb23d0aa247e10a3422",
+      "sha256": "e599e6b742d3ab839814e0b688a4ea89bee9800ad201b83be0cf0c9f9407d98a",
       "size": 134217728,
-      "url": "https://mirrorbits.lineageos.org/full/nabu/20261213/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/nabu/20261220/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/nabu/20261213/dtbo.img",
-      "sha1": "14ad23c48b8ede6a79d5ffbaf33f9786c4199665",
-      "sha256": "c91caa1636a745aea419b2f3143eec966a155b98e82feb418b3009ee9c39b90d",
+      "filepath": "/full/nabu/20261220/dtbo.img",
+      "sha1": "7a8ce61434668f237af647123c9b0f85a9e24532",
+      "sha256": "e951a5e92c1bff55d3ebedcac850d39b08c55a5ee409f93825d2f125a4131e50",
       "size": 33554432,
-      "url": "https://mirrorbits.lineageos.org/full/nabu/20261213/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/nabu/20261220/dtbo.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/nabu/20261213/super_empty.img",
+      "filepath": "/full/nabu/20261220/super_empty.img",
       "sha1": "6d3e2d21907eb289e0d9dfafe4dddd5d4015ad5c",
       "sha256": "566bc60388257b4910d90e573697d0ac938fd8d85f93f30c84bd2ec7e92076ed",
       "size": 5080,
-      "url": "https://mirrorbits.lineageos.org/full/nabu/20261213/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/nabu/20261220/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/nabu/20261213/vbmeta.img",
-      "sha1": "d1e38825e1af4a11d74dd3dcfd324a0fb21d9c3c",
-      "sha256": "0c98525ee71f450ee5b7d51677481869cea62ad1b57656d4b0b65e4b5381d724",
+      "filepath": "/full/nabu/20261220/vbmeta.img",
+      "sha1": "7115b79c90c9f9c5310838556206ad2a14fa9852",
+      "sha256": "22e2835acd6e53d6dcc65a43d5ba843ca2d3a1f9b4a098a146ed6f4735cd24bd",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/nabu/20261213/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/nabu/20261220/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/nabu/20261213/vendor_boot.img",
-      "sha1": "f68e7524be08a4ff66c6cb51def657ec4009e1ac",
-      "sha256": "34c54d9717b75b1049432e60e9d009add8345d91b3c2d0a7e7a87eab87073e51",
+      "filepath": "/full/nabu/20261220/vendor_boot.img",
+      "sha1": "2bd9f82fdbdedfbf295bd0d5635b566045c0d488",
+      "sha256": "33c2100e41f79a9fe237e6f4f941bcd8a601b083857acfe968e066357d013e0f",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/nabu/20261213/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/nabu/20261220/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/nabu/20261213/build-manifest.xml",
-      "sha1": "71c79e619dbce1c0e84edf23dd9906aa43e0512f",
-      "sha256": "c6ac5da1e7c4138f1cc0e8793c35af98b37d068a8eb95b1ac0ba8b1490607eb2",
+      "filepath": "/full/nabu/20261220/build-manifest.xml",
+      "sha1": "1bcb1f837f63022a63f7f3adf2ba818e0671a357",
+      "sha256": "1f34e818466978fd453f990d6a20ee1c3f8cc243dbc3127b4a7f39d4fb68857c",
       "size": 305625,
-      "url": "https://mirrorbits.lineageos.org/full/nabu/20261213/build-manifest.xml"
+      "url": "https://mirrorbits.lineageos.org/full/nabu/20261220/build-manifest.xml"
     }
   ],
   "type": "nightly",
