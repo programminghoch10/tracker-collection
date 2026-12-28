@@ -1,84 +1,84 @@
 {
-  "date": "2026-12-21",
-  "datetime": 1797811353,
+  "date": "2026-12-28",
+  "datetime": 1798416140,
   "files": [
     {
-      "date": "2026-12-21",
-      "datetime": 1797811353,
-      "filename": "lineage-24.0-20261221-nightly-fuxi-signed.zip",
-      "filepath": "/full/fuxi/20261221/lineage-24.0-20261221-nightly-fuxi-signed.zip",
+      "date": "2026-12-28",
+      "datetime": 1798416140,
+      "filename": "lineage-24.0-20261228-nightly-fuxi-signed.zip",
+      "filepath": "/full/fuxi/20261228/lineage-24.0-20261228-nightly-fuxi-signed.zip",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4884:186210,payload.bin:4884:2208314917,payload_properties.txt:2208319859:156,apex_info.pb:2189:1414,care_map.pb:3650:1187,metadata:69:679,metadata.pb:816:1325                        ",
-      "sha1": "606d0d5cbe36fdc30b5f5081da1675a53615a0fb",
-      "sha256": "fa121437804b28b65bb6aff41705628c58889c5576b9c526f306f34b8e382afb",
-      "size": 2208323006,
+      "ota_property_files": "payload_metadata.bin:4884:186156,payload.bin:4884:2208297670,payload_properties.txt:2208302612:156,apex_info.pb:2189:1414,care_map.pb:3650:1187,metadata:69:679,metadata.pb:816:1325                        ",
+      "sha1": "b7f5e591057387090ff76d96391202ab9b26d76b",
+      "sha256": "a3baaaefbae1cdff0c91c123df72bc67616c7f64545593dea34f128ab10a6db6",
+      "size": 2208305759,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/lineage-24.0-20261221-nightly-fuxi-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/lineage-24.0-20261228-nightly-fuxi-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/fuxi/20261221/boot.img",
-      "sha1": "c6a8adbd1420e61f79c3b9e0b8f7d816cb040de5",
-      "sha256": "a70a95f2150fc5acc7fbe598c65ec211e47fec7b2a452cc5ab699179b77e7112",
+      "filepath": "/full/fuxi/20261228/boot.img",
+      "sha1": "01daa7acf955c32a5c74681ddae45eb10684a0a2",
+      "sha256": "844a59556ec6c98bab71b6aac1477dcabffa87d3b44fad36a6f7bbcc9a87748f",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/fuxi/20261221/dtbo.img",
-      "sha1": "3566483a38e494ecbf50a1e9d8fd14c8b714fde3",
-      "sha256": "09d39dc440cfb5d134a6a6bf8fd4b65acf5c6d6bc9f6191351ca38af250b92eb",
+      "filepath": "/full/fuxi/20261228/dtbo.img",
+      "sha1": "d379da919e426b70b34c0278c484afc6561473f4",
+      "sha256": "eab993eff9fe4d7178f8af3b33643eb980ea6a0c9cfba65b7115fe666342e6f1",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/dtbo.img"
     },
     {
       "filename": "init_boot.img",
-      "filepath": "/full/fuxi/20261221/init_boot.img",
+      "filepath": "/full/fuxi/20261228/init_boot.img",
       "sha1": "94eab6d9c76b1e37297c69c5c380805ebd9e3cce",
       "sha256": "959d7f290f5906c0c1e0e366b8c84ecf94649b2a47cf44f42aed9e9a5a04e14f",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/init_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/init_boot.img"
     },
     {
       "filename": "recovery.img",
-      "filepath": "/full/fuxi/20261221/recovery.img",
-      "sha1": "85b8c087dcf3fef747aeb7a3ea7d96b9fdcfd62e",
-      "sha256": "9559f4299bdcd7ddb5e95c823ec5f781a73f915715b0307df3322081e8960a52",
+      "filepath": "/full/fuxi/20261228/recovery.img",
+      "sha1": "6fea0a4af83a64889e0b4fafe2fc1e78461dfe70",
+      "sha256": "91f286b71d00cbb10ee0b83a5a9be158d9ee8ffb8b4abbce39ef8d88adb50e67",
       "size": 104857600,
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/recovery.img"
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/recovery.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/fuxi/20261221/super_empty.img",
+      "filepath": "/full/fuxi/20261228/super_empty.img",
       "sha1": "cef9ea0c4c762a8e4b5da55d59cd34fbd410b588",
       "sha256": "24b651972e83fa79eb377c765ab5487e79c121abdf22bcfc98ed826b7551fb02",
       "size": 5288,
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/fuxi/20261221/vbmeta.img",
-      "sha1": "12294f911ef21a830c6d5da6ff774bfdff7b8ff0",
-      "sha256": "b5d73f790120e6cb568305216e3c5e8f6b1bf6b1f910266e6d96c28b9ed2c752",
+      "filepath": "/full/fuxi/20261228/vbmeta.img",
+      "sha1": "c2e933d796b3c50827717c9759bd834d7c01b45f",
+      "sha256": "b459bc0993d28bdc7ed8042b286eedd246c700207a58d38528fc89e10dc85501",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/fuxi/20261221/vendor_boot.img",
-      "sha1": "9c008c4aff4f317dd0ea9d96a50b80b841e95ae7",
-      "sha256": "7e03e39f41a43f116c3bb6e5b6e0f2e24be3c39b98ecf1d01a7556c0416ca347",
+      "filepath": "/full/fuxi/20261228/vendor_boot.img",
+      "sha1": "b77f8f0d679e979d056dfba084b85f9f3a06a87b",
+      "sha256": "1c4c5ad000f32f39392dfabe93b864a2d102e108367586f7c55dc05522f4d6ac",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/fuxi/20261221/build-manifest.xml",
-      "sha1": "bf9e970c63f1797419512fe507c782fc9f2e61a4",
-      "sha256": "37142284a891e1bb41850fae9c0ce1eb2332beb5ca3ca0f1b7aa0bbec9d19e3f",
-      "size": 306145,
-      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261221/build-manifest.xml"
+      "filepath": "/full/fuxi/20261228/build-manifest.xml",
+      "sha1": "d7d2ad209a0ad1baa20a86430c159495345f626b",
+      "sha256": "101f1343dc669041d7b715953e2317c954784ee924321e7dca72c99bd5a7af43",
+      "size": 306363,
+      "url": "https://mirrorbits.lineageos.org/full/fuxi/20261228/build-manifest.xml"
     }
   ],
   "type": "nightly",
