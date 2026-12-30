@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-23",
-  "datetime": 1797997163,
+  "date": "2026-12-30",
+  "datetime": 1798605929,
   "files": [
     {
-      "date": "2026-12-23",
-      "datetime": 1797997163,
-      "filename": "lineage-24.0-20261223-nightly-venus-signed.zip",
-      "filepath": "/full/venus/20261223/lineage-24.0-20261223-nightly-venus-signed.zip",
+      "date": "2026-12-30",
+      "datetime": 1798605929,
+      "filename": "lineage-24.0-20261230-nightly-venus-signed.zip",
+      "filepath": "/full/venus/20261230/lineage-24.0-20261230-nightly-venus-signed.zip",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:4724:160951,payload.bin:4724:1585644123,payload_properties.txt:1585648905:156,apex_info.pb:2117:1414,care_map.pb:3578:1099,metadata:69:684,metadata.pb:821:1248                        ",
-      "sha1": "4440051b4da12deb6fc2f94879e28aea406e3fa3",
-      "sha256": "fb11598b6a5609db03e39280f10f96af068a4da5d78511e163f2277bdd83c642",
-      "size": 1585652052,
+      "ota_property_files": "payload_metadata.bin:4724:160951,payload.bin:4724:1585641750,payload_properties.txt:1585646532:156,apex_info.pb:2117:1414,care_map.pb:3578:1099,metadata:69:684,metadata.pb:821:1248                        ",
+      "sha1": "0e73660faa994c564d6da27e290d41e1b4013314",
+      "sha256": "697b719cf2219edee36f3220fa7fe4a3cf328ee94a8fa6a1b72d58fba934b8bf",
+      "size": 1585649679,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/venus/20261223/lineage-24.0-20261223-nightly-venus-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/venus/20261230/lineage-24.0-20261230-nightly-venus-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/venus/20261223/boot.img",
-      "sha1": "3f10bc04b7ae6775da6d4e675cb9dbfa90c47a05",
-      "sha256": "926cbf73974750e2d65aa3eac7c902fc360d4d7c2ad972d365ab140027621c8c",
+      "filepath": "/full/venus/20261230/boot.img",
+      "sha1": "ae7d3415b5330eac9cb13743c83a92c6a432cf1f",
+      "sha256": "c20a8b89fd656a0d9e56639aa8d7427940be6abd32ec1489ccb5402932e40822",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/venus/20261223/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/venus/20261230/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/venus/20261223/dtbo.img",
-      "sha1": "ce0381a7f4106ae9e61a4f27093ea85aa15c7582",
-      "sha256": "909bd52ef68020848e6b9c8d8db49135b7baab613e905cc1b60f3f426e812da7",
+      "filepath": "/full/venus/20261230/dtbo.img",
+      "sha1": "841e4d9200f4a1a11b7d0b826fa04314198a37a7",
+      "sha256": "15456a72e82ffb90fbecf4fe2fc6e792a9558502dddaa4859d72373a3584692c",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/venus/20261223/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/venus/20261230/dtbo.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/venus/20261223/vbmeta.img",
-      "sha1": "30959aabbfe209263daf2e106a29bea692d87404",
-      "sha256": "6585f50dc4d6839872e4b6c3197c80f942712a26183ee4bc55c833dfbfbc0399",
+      "filepath": "/full/venus/20261230/vbmeta.img",
+      "sha1": "9db6479dad174bcae35f61b3559dbae5360cefc4",
+      "sha256": "30bea8821803ff6256008b39cff1443ef708d278f7113b397a14d9199f218380",
       "size": 8192,
-      "url": "https://mirrorbits.lineageos.org/full/venus/20261223/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/venus/20261230/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/venus/20261223/vendor_boot.img",
-      "sha1": "b1f9b6b596683de0bbd1a39ead7d7fb65ba0edce",
-      "sha256": "0d0b179531f32f90b0098802625b999c4a5d27805b15e1c8fcb6d306b5c0099c",
+      "filepath": "/full/venus/20261230/vendor_boot.img",
+      "sha1": "f58da4f59827b1d961195038cfaa93e6391eaf3a",
+      "sha256": "6c37dab825ec895dd8978b60b9622b068570e33537d2c5a82bda61e8a0c65cd1",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/venus/20261223/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/venus/20261230/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/venus/20261223/build-manifest.xml",
-      "sha1": "4897f310b53e3640254f2749c12e8cb6a4984db3",
-      "sha256": "6241563365b18dff8c846c73a5b3771d18550cb15768d8261c5ca4cd7791fb19",
-      "size": 305627,
-      "url": "https://mirrorbits.lineageos.org/full/venus/20261223/build-manifest.xml"
+      "filepath": "/full/venus/20261230/build-manifest.xml",
+      "sha1": "e616094b8125ac00bd4a1a72b7527a34e35d9a31",
+      "sha256": "a03a1ed971c52a0caf8896b239dd45353d31ed7ee5d5f56c8f4ac63019713b70",
+      "size": 305845,
+      "url": "https://mirrorbits.lineageos.org/full/venus/20261230/build-manifest.xml"
     }
   ],
   "type": "nightly",
