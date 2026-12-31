@@ -1,84 +1,84 @@
 {
-  "date": "2026-12-24",
-  "datetime": 1798103600,
+  "date": "2026-12-31",
+  "datetime": 1798683112,
   "files": [
     {
-      "date": "2026-12-24",
-      "datetime": 1798103600,
-      "filename": "lineage-24.0-20261224-nightly-fairlady-signed.zip",
-      "filepath": "/full/fairlady/20261224/lineage-24.0-20261224-nightly-fairlady-signed.zip",
+      "date": "2026-12-31",
+      "datetime": 1798683112,
+      "filename": "lineage-24.0-20261231-nightly-fairlady-signed.zip",
+      "filepath": "/full/fairlady/20261231/lineage-24.0-20261231-nightly-fairlady-signed.zip",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:5180:174720,payload.bin:5180:1933042352,payload_properties.txt:1933047590:156,apex_info.pb:2318:1508,care_map.pb:3873:1260,metadata:69:693,metadata.pb:830:1440                        ",
-      "sha1": "a7b5967f72327983302300e8f9088e2cb072b572",
-      "sha256": "3ef612a580a7b772ea4d3c3222f79aaf682fd9673108c42e0d24dc0d95d28494",
-      "size": 1933050737,
+      "ota_property_files": "payload_metadata.bin:5180:174719,payload.bin:5180:1933135319,payload_properties.txt:1933140557:156,apex_info.pb:2318:1508,care_map.pb:3873:1260,metadata:69:693,metadata.pb:830:1440                        ",
+      "sha1": "a48a72548b2ad1fe1e8ef2005b779ec1b2e999e3",
+      "sha256": "e5a92684a6a5c01c6bcd5fcbf67d42b4557a1db96063bbd6fd7f378b7741f7c2",
+      "size": 1933143704,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/lineage-24.0-20261224-nightly-fairlady-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/lineage-24.0-20261231-nightly-fairlady-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/fairlady/20261224/boot.img",
-      "sha1": "7c5b77a57cf4f1d6899942d3ee49bdf08abb9280",
-      "sha256": "b094ad6a7afd9c15e448940cf801ac685e726032e30d7a6082a42415f1210458",
+      "filepath": "/full/fairlady/20261231/boot.img",
+      "sha1": "17b2522d18059ccc1f72e1370018a904d819aa14",
+      "sha256": "c7e1fe309a70eaaf06808d0c74e07dc749658e09f3d471dac614ee465a72ca10",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/fairlady/20261224/dtbo.img",
-      "sha1": "07ed3541b42f7cd1c76f38e34163bf38d66b9483",
-      "sha256": "3f3fe0a242169f10956f92f0bbbaab0fc7866305a0fc77a0448f4f378e700e45",
+      "filepath": "/full/fairlady/20261231/dtbo.img",
+      "sha1": "263f23ed2f92561f96e098226e426b428c3bbd20",
+      "sha256": "eb464035b26c5326e9d50f9b85b9854dc7beca30483f99aaa64f5978325b1572",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/dtbo.img"
     },
     {
       "filename": "init_boot.img",
-      "filepath": "/full/fairlady/20261224/init_boot.img",
-      "sha1": "416abe5cd74b1c7be5ac5b4e039d8af62d9bdf70",
-      "sha256": "5dc68b70b9dc9a1fdf06573e0b2c5be843f5c929d4faf111ca5f1cd110f8eefa",
+      "filepath": "/full/fairlady/20261231/init_boot.img",
+      "sha1": "179ae01718fdcb62f7b3d610adfd423896ff275c",
+      "sha256": "64a15184369104e6f0b0b835874621bcd3d91130ea887f06eeae6afe96c8b942",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/init_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/init_boot.img"
     },
     {
       "filename": "recovery.img",
-      "filepath": "/full/fairlady/20261224/recovery.img",
-      "sha1": "47a1a79d5b265e25691b7af4fde8a32c2825a9e4",
-      "sha256": "3db4616a3f2c611937de133a361dda87e3c7ed58cd87704d53ed2869f3dabf09",
+      "filepath": "/full/fairlady/20261231/recovery.img",
+      "sha1": "120a11d711c84ef874d8db84606ac7a79ff96352",
+      "sha256": "54f3109aac059700d7ff66327a9b2943b8c66ce3bbeca0ea68caf1129c23867d",
       "size": 104857600,
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/recovery.img"
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/recovery.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/fairlady/20261224/super_empty.img",
+      "filepath": "/full/fairlady/20261231/super_empty.img",
       "sha1": "1ae99b0afd444bda3df598b6155f926acc02b06f",
       "sha256": "9ad40dafb6d6aa2196c372a0bef31563289966694ef58e78c6ecf03c756a023b",
       "size": 5288,
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/fairlady/20261224/vbmeta.img",
-      "sha1": "b72c0a5ef2687487da395617d12c19980fa8d1f5",
-      "sha256": "0ab20f2f83c14ea167b7c7c9b8c856dfc7818cf155d0efa257534d02d72ed90f",
+      "filepath": "/full/fairlady/20261231/vbmeta.img",
+      "sha1": "5daa608d8c8b34c9f1a876f386d37dfc9bf55bab",
+      "sha256": "ec6f71f37d0afc1706336afd48415cb23c0310d422dfbb7cc3a1e204fece3b3f",
       "size": 12288,
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/fairlady/20261224/vendor_boot.img",
-      "sha1": "eebafde5d4f6b4cb93e4fb9832bb72c22a5f3244",
-      "sha256": "9efd60597b66c1a3da4d02582352954b83c2e79e3390fbdac2a14a094d9746b2",
+      "filepath": "/full/fairlady/20261231/vendor_boot.img",
+      "sha1": "b0ba644ddcf2c2fe0e0a7e26ec3ef887010f3b4c",
+      "sha256": "f716dac5e7a3fbf8a3d6f0793b15f7f570bdf8d953307e3206d221fcb0ef74f3",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/fairlady/20261224/build-manifest.xml",
-      "sha1": "1c713608ce314e6cacb86903e90dcdecd4024316",
-      "sha256": "dc7194bc378818d4566bd76360d5b4b0cb0f2d1d8b722ff6e67e8d63e1dbdf3d",
-      "size": 321619,
-      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261224/build-manifest.xml"
+      "filepath": "/full/fairlady/20261231/build-manifest.xml",
+      "sha1": "d3a464c274fb406db90c5c6d00154ccccd9fd9b0",
+      "sha256": "64d34b90f0a9438b09f44b23bccf2d38f94e65e4c5e611544ee181080c207d49",
+      "size": 322049,
+      "url": "https://mirrorbits.lineageos.org/full/fairlady/20261231/build-manifest.xml"
     }
   ],
   "type": "nightly",
