@@ -1,84 +1,84 @@
 {
-  "date": "2026-12-24",
-  "datetime": 1798097447,
+  "date": "2026-12-31",
+  "datetime": 1798691477,
   "files": [
     {
-      "date": "2026-12-24",
-      "datetime": 1798097447,
-      "filename": "lineage-24.0-20261224-nightly-erhai-signed.zip",
-      "filepath": "/full/erhai/20261224/lineage-24.0-20261224-nightly-erhai-signed.zip",
+      "date": "2026-12-31",
+      "datetime": 1798691477,
+      "filename": "lineage-24.0-20261231-nightly-erhai-signed.zip",
+      "filepath": "/full/erhai/20261231/lineage-24.0-20261231-nightly-erhai-signed.zip",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:5254:164044,payload.bin:5254:1760567598,payload_properties.txt:1760572910:156,apex_info.pb:2398:1466,care_map.pb:3911:1296,metadata:69:709,metadata.pb:846:1504                        ",
-      "sha1": "d46c1bb217c1d63e243542a06125e5c3cf12bb95",
-      "sha256": "a0e0d3ceba5c30b0fc878068e0a45ea13b6b143c419f038ffe2420e0d6b22853",
-      "size": 1760576057,
+      "ota_property_files": "payload_metadata.bin:5226:164044,payload.bin:5226:1760553348,payload_properties.txt:1760558632:156,apex_info.pb:2384:1466,care_map.pb:3897:1282,metadata:69:709,metadata.pb:846:1490                        ",
+      "sha1": "a9e642a01c1ab0e57f2e2b667ba7a799f29879d6",
+      "sha256": "8f3bf567593c3b4ce8c67cf5c0dc6872c1b2c10191fd035341013291adbfe189",
+      "size": 1760561779,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/lineage-24.0-20261224-nightly-erhai-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/lineage-24.0-20261231-nightly-erhai-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/erhai/20261224/boot.img",
-      "sha1": "f7b7b5e18f0d1fc9e525cbd659b34c11414c8f57",
-      "sha256": "4c7c0599cb69e27dc59d325b2d1565471a95abbfc265ef505ad15b2f46567b2d",
+      "filepath": "/full/erhai/20261231/boot.img",
+      "sha1": "0975c0cc4738b83fc271d289bdf332050c062904",
+      "sha256": "755b9a46410effeccae9b0a3191ff3f76a7cc4571253c1bc9c8b4af7761fadb3",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/erhai/20261224/dtbo.img",
-      "sha1": "7f8ea7ea657f069f8a1ae542ba659d23f2d48080",
-      "sha256": "e7cf5d37ebf652fee8edcc7f735d067470979e0c14a7c96b038f809f5419a64f",
+      "filepath": "/full/erhai/20261231/dtbo.img",
+      "sha1": "732ce9b7f7913864f575707b5c61cec59239bb6f",
+      "sha256": "c75d4b122fc72966a094f41bd0d81aa8abf4b38880eeb1f018029ccba75e6c0f",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/dtbo.img"
     },
     {
       "filename": "init_boot.img",
-      "filepath": "/full/erhai/20261224/init_boot.img",
-      "sha1": "b6ab0214a5f03194f5ed39569e5164c0c6d513f4",
-      "sha256": "4c8259a0063e26b9feace7e9233787743fbaa80eb689f1ef2a95f02eacd648e2",
+      "filepath": "/full/erhai/20261231/init_boot.img",
+      "sha1": "ce7da5e76465bea45b552d96f1edc23af1a54b91",
+      "sha256": "1f6c5b6af6e331db6c7a39762c462fca9b4c2e924272925a4a46ff6efd7b0591",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/init_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/init_boot.img"
     },
     {
       "filename": "recovery.img",
-      "filepath": "/full/erhai/20261224/recovery.img",
-      "sha1": "c6a2c571a9b6d984470ae277af6b9d214c8e0ca9",
-      "sha256": "042c64a52f483b6b3f6b797b98f063d036aa733b1acee750caa874109a6ab68c",
+      "filepath": "/full/erhai/20261231/recovery.img",
+      "sha1": "55d8a520c243f260d44292ad3d8ae2185e38a106",
+      "sha256": "fdc5b265aee27349b47c66c02ff8ebd9e7fea32c34d18d04c4dd2eac9830169c",
       "size": 104857600,
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/recovery.img"
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/recovery.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/erhai/20261224/super_empty.img",
+      "filepath": "/full/erhai/20261231/super_empty.img",
       "sha1": "890f03a5a048841d2d9d4caf511f8d3c55c5f972",
       "sha256": "52325d84b06ece7c9014ec1fc26c0817b79d38076d0085cfd9b3180db37fd7e6",
       "size": 5288,
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/erhai/20261224/vbmeta.img",
-      "sha1": "02d3d485c5eccc3921771dc864c2f7da151730b9",
-      "sha256": "9a79430e527dce7b6bac03983d9014e1b3a9ed7f5b8a5bdd17cd757ef56e7d36",
+      "filepath": "/full/erhai/20261231/vbmeta.img",
+      "sha1": "2482ea367e69da41aec3f517d8fc9615eba53720",
+      "sha256": "761d0de166eacf0995c87d8bbf591d39d94e05bba668af5de701dd007a9cd38d",
       "size": 12288,
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/erhai/20261224/vendor_boot.img",
-      "sha1": "3bd25e3e29b398be29202ea13311b997a94186b3",
-      "sha256": "3af7e6d85f5219f8932aa3eda8bd762bf2160eac4f50d35b92b901102f6aed2c",
+      "filepath": "/full/erhai/20261231/vendor_boot.img",
+      "sha1": "0a77c2ebb51d64e1fe36bb1851e53c7fdb01c843",
+      "sha256": "38160b3f9f81c0931f6ce4ef1de2d1e45ae6c7b6ef5c740d11b8ad0389eff6bd",
       "size": 100663296,
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/erhai/20261224/build-manifest.xml",
-      "sha1": "496a44454fa516d3c829afa9b9224f3ab3e13bca",
-      "sha256": "0e547f16acf0c7bea3b133193bec6fabe36c85729949a4e8369fc551cd8b6d25",
-      "size": 306155,
-      "url": "https://mirrorbits.lineageos.org/full/erhai/20261224/build-manifest.xml"
+      "filepath": "/full/erhai/20261231/build-manifest.xml",
+      "sha1": "a471e8e634afd0f00aecbb99f94839a570f2707e",
+      "sha256": "388502fb3baa9991213b9bf6a31b17674e19d25ed3b159ea01cade60c96fe1c8",
+      "size": 306585,
+      "url": "https://mirrorbits.lineageos.org/full/erhai/20261231/build-manifest.xml"
     }
   ],
   "type": "nightly",
