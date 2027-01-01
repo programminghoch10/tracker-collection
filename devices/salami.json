@@ -1,84 +1,84 @@
 {
-  "date": "2026-12-25",
-  "datetime": 1798161950,
+  "date": "2027-01-01",
+  "datetime": 1798788743,
   "files": [
     {
-      "date": "2026-12-25",
-      "datetime": 1798161950,
-      "filename": "lineage-24.0-20261225-nightly-salami-signed.zip",
-      "filepath": "/full/salami/20261225/lineage-24.0-20261225-nightly-salami-signed.zip",
+      "date": "2027-01-01",
+      "datetime": 1798788743,
+      "filename": "lineage-24.0-20270101-nightly-salami-signed.zip",
+      "filepath": "/full/salami/20270101/lineage-24.0-20270101-nightly-salami-signed.zip",
       "os_patch_level": "2026-12-01",
       "os_sdk_level": 37,
-      "ota_property_files": "payload_metadata.bin:5233:191257,payload.bin:5233:2238402400,payload_properties.txt:2238407691:156,apex_info.pb:2417:1414,care_map.pb:3878:1308,metadata:69:711,metadata.pb:848:1521                        ",
-      "sha1": "cd4938c44e954a80361522195ec2b6bf37fccf24",
-      "sha256": "51cae455c99c4e4c5fb9a50c104986c4245384130a6d400ed1e57ae12ba74196",
-      "size": 2238410838,
+      "ota_property_files": "payload_metadata.bin:5233:191200,payload.bin:5233:2237845749,payload_properties.txt:2237851040:156,apex_info.pb:2417:1414,care_map.pb:3878:1308,metadata:69:711,metadata.pb:848:1521                        ",
+      "sha1": "e8cdf254b6e269ae05daccb5ad81d159bae0eca3",
+      "sha256": "b034417a6da0c7e32af024be1f00ae9c820dec77a659fd804d62c2ae26d07062",
+      "size": 2237854187,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/lineage-24.0-20261225-nightly-salami-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/lineage-24.0-20270101-nightly-salami-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/salami/20261225/boot.img",
-      "sha1": "513c000d1e84ae44a6ecda3a71974463b51321f3",
-      "sha256": "1221d8e10f171a6904f1c5d7776e56dc9dd22426fb5c9ca0a8a6645d6e91d9b4",
+      "filepath": "/full/salami/20270101/boot.img",
+      "sha1": "3d41970dbc1512e7d601f0b312ea8e9284223658",
+      "sha256": "5b45b66dfbf456f2146ab9a3259ec3edd6d049db29731e68011c1944b736ce30",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/salami/20261225/dtbo.img",
-      "sha1": "ceedc23e836cc8ac3e5438b4770b87c89b022cc4",
-      "sha256": "5b91bdc103d4a56b51022273697a4f2df3ce9671ada5bb3aaa9acc3710a7e364",
+      "filepath": "/full/salami/20270101/dtbo.img",
+      "sha1": "e680195c0cb82f0973934bdbd087a19344296691",
+      "sha256": "4de24e9c30b221782f6aa0f904f6ee195c49ee9ac009acf455d11fcfb584fe34",
       "size": 25165824,
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/dtbo.img"
     },
     {
       "filename": "init_boot.img",
-      "filepath": "/full/salami/20261225/init_boot.img",
-      "sha1": "0a19bc8b2a72798faa6f5a91d55a4c02815819ea",
-      "sha256": "0179d92fb047240ad5c588340745b2e2fde84ea4315fc850d132a42ae3150446",
+      "filepath": "/full/salami/20270101/init_boot.img",
+      "sha1": "d760dfc366dea8252bfa1235bcab02b46382e161",
+      "sha256": "a31eb740ebfdbc00e21a990732fd1f366b121ab84420969d009c1d2d735eed13",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/init_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/init_boot.img"
     },
     {
       "filename": "recovery.img",
-      "filepath": "/full/salami/20261225/recovery.img",
-      "sha1": "ad989a902530d0606dc057cc03189d6c624fa3ec",
-      "sha256": "c57e7d918084954d9ae165184971aa2be129cb3c57fd403e8ffbe5dfdb58c217",
+      "filepath": "/full/salami/20270101/recovery.img",
+      "sha1": "87c5d0d709106bdf5d3aad02db2bb443aa580ab3",
+      "sha256": "af2a3163c0ca9b081a31a15c960a19991fcd5bd4d1fad6aa1eba5916cf2e2d47",
       "size": 104857600,
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/recovery.img"
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/recovery.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/salami/20261225/super_empty.img",
+      "filepath": "/full/salami/20270101/super_empty.img",
       "sha1": "8fc492d5b727123f7b0cb7790c37201c148c6359",
       "sha256": "f7b50f6cf2fe76eb078351bb883199000450450c4fc06e0498d3c47c956076fe",
       "size": 5288,
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/salami/20261225/vbmeta.img",
-      "sha1": "1c9b9bc179b686b496e7a5c3a625c3820a032a9a",
-      "sha256": "613909f5fd505adb447da76f4f8fe24f63149c81b80c59e41f0332034a54b8b7",
+      "filepath": "/full/salami/20270101/vbmeta.img",
+      "sha1": "8e56d2858d43311c5d0f9c431f4c6d28ce85b2f0",
+      "sha256": "75b3c40183d383af02da8068c648f27bdf015208207b509bba161875ce116470",
       "size": 12288,
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/salami/20261225/vendor_boot.img",
-      "sha1": "fa38b470e0a39d3b299f47ab9bdf0fe1f7e590cf",
-      "sha256": "a99c34806d117f759668f48be94aaf33491c2be5b96bc609db4abbb7f7876adb",
+      "filepath": "/full/salami/20270101/vendor_boot.img",
+      "sha1": "e155edb183329c857be83fa948b30e0309d7aa5a",
+      "sha256": "9b962db781b29df55bb0262c1dbc9e11eb0a248538772071c791d307ed439744",
       "size": 201326592,
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/salami/20261225/build-manifest.xml",
-      "sha1": "90b0bc14da8735bcb69cf1bc5af0866845fc667f",
-      "sha256": "fef2b976f831fc0bd0781468e23c4dfccf4cf2a89f382c1dd8975907de72f083",
-      "size": 306417,
-      "url": "https://mirrorbits.lineageos.org/full/salami/20261225/build-manifest.xml"
+      "filepath": "/full/salami/20270101/build-manifest.xml",
+      "sha1": "9d92983dbcff5bec8dd2681707dd7123e79b87c2",
+      "sha256": "6e27931baf94725d3726c4ce753d971586d82c2287cbcae9422bba2e37764ee8",
+      "size": 306847,
+      "url": "https://mirrorbits.lineageos.org/full/salami/20270101/build-manifest.xml"
     }
   ],
   "type": "nightly",
