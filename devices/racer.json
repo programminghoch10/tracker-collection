@@ -1,15 +1,15 @@
 {
   "date": "2026-12-31",
-  "datetime": 1798690601,
+  "datetime": 1798754950,
   "files": [
     {
       "date": "2026-12-31",
-      "datetime": 1798690601,
+      "datetime": 1798754950,
       "filename": "lineage-23.2-20261231-nightly-racer-signed.zip",
       "filepath": "/full/racer/20261231/lineage-23.2-20261231-nightly-racer-signed.zip",
       "os_patch_level": "2026-12-01",
-      "os_sdk_level": 36,
-      "ota_property_files": "payload_metadata.bin:4563:131621,payload.bin:4563:1181709951,payload_properties.txt:1181714572:156,apex_info.pb:2102:1279,care_map.pb:3428:1088,metadata:69:682,metadata.pb:819:1235                        ",
+      "os_sdk_level": 37,
+      "ota_property_files": "payload_metadata.bin:4688:128701,payload.bin:4688:1158776203,payload_properties.txt:1158780949:156,apex_info.pb:2104:1414,care_map.pb:3565:1076,metadata:69:682,metadata.pb:819:1237                        ",
       "sha1": "f7e7b4c45e05ab0d11d3078ecd8a10bcc5fc8bf7",
       "sha256": "99319a287e05dcc8024508a866940083b4cf4986e74f3c552f56f44d48005352",
       "size": 1181717719,
@@ -17,54 +17,62 @@
       "url": "https://mirrorbits.lineageos.org/full/racer/20261231/lineage-23.2-20261231-nightly-racer-signed.zip"
     },
     {
+      "filename": "lineage-24.0-20261231-nightly-racer-signed.zip",
+      "filepath": "/full/racer/20261231/lineage-24.0-20261231-nightly-racer-signed.zip",
+      "sha1": "2d834a374edf07f2d1a31daba3ba7404ba010c8a",
+      "sha256": "660b9af05a6e4fd986eb01940ad217011edcef5b5ba7a0a5237596fe368c515d",
+      "size": 1158784096,
+      "url": "https://mirrorbits.lineageos.org/full/racer/20261231/lineage-24.0-20261231-nightly-racer-signed.zip"
+    },
+    {
       "filename": "boot.img",
       "filepath": "/full/racer/20261231/boot.img",
-      "sha1": "db1b972938ff525200c85c0257446c805b912eb7",
-      "sha256": "a18083f102ec7c1bd46bd0c4f1d68288890d35d0a1339fc76b6a52ac2cde6e32",
+      "sha1": "9eaccfaff483b52485a62d5722c35011a4740fc6",
+      "sha256": "cf66ad27519578b207eb7db2c3fb39d7e4d399fa908f37aac8156dc505f73496",
       "size": 100663296,
       "url": "https://mirrorbits.lineageos.org/full/racer/20261231/boot.img"
     },
     {
       "filename": "dtbo.img",
       "filepath": "/full/racer/20261231/dtbo.img",
-      "sha1": "935d64e791ab986331c953a4191bed739425f57f",
-      "sha256": "249dd6064083cbcb46c30bed52feba453f1343bb2bb4cd6ead697d5ea0e4daea",
+      "sha1": "a9811fabaf40f041ebba9c2f70fb624f760a4e69",
+      "sha256": "0dd320110bf90b8d056a7012ea9586d058403efea7cf905d5c276d8243c8fafe",
       "size": 2097152,
       "url": "https://mirrorbits.lineageos.org/full/racer/20261231/dtbo.img"
     },
     {
       "filename": "recovery.img",
       "filepath": "/full/racer/20261231/recovery.img",
-      "sha1": "e28cc6eaa0c744ff308cc7845d3889c987ae0f78",
-      "sha256": "6ecfb715ad497bca8b6d20ec700eb6221dd116c48fc4bf946ce487aff3121579",
+      "sha1": "34efd13189bfe41b26e7af1053708e78e25d5331",
+      "sha256": "0fd3161c48b9d7582ed68888e47dbeb6e5a812566efc4728c05de6f8f9091df4",
       "size": 104857600,
       "url": "https://mirrorbits.lineageos.org/full/racer/20261231/recovery.img"
     },
     {
       "filename": "super_empty.img",
       "filepath": "/full/racer/20261231/super_empty.img",
-      "sha1": "45ebe8cf6adc4ea57763edfdbcea83f8b9889453",
-      "sha256": "fb29538b4370a5a9ee125e35ee36b83a864812f3ed4bacf4986d57fe8354b096",
+      "sha1": "658565cda7e5a74d924e5e861e102b9cba392798",
+      "sha256": "c543b56bcbee32d26db3c606f3c039474e24daf37befbcde9e51d71c42e3808f",
       "size": 5056,
       "url": "https://mirrorbits.lineageos.org/full/racer/20261231/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
       "filepath": "/full/racer/20261231/vbmeta.img",
-      "sha1": "377f2a1ae3929c6b179dfff6fa358a35c1b260c6",
-      "sha256": "12be0495e3ed07506863b340998b4cc155b2f60217d738236ee826b33b1adba3",
+      "sha1": "03075faf8e19756ed71902f92d15823edd1d12dc",
+      "sha256": "d278073be36651d216f8d4112ca408130d3bacc18ce7eb426729c427bcd3a313",
       "size": 8192,
       "url": "https://mirrorbits.lineageos.org/full/racer/20261231/vbmeta.img"
     },
     {
       "filename": "build-manifest.xml",
       "filepath": "/full/racer/20261231/build-manifest.xml",
-      "sha1": "f62d94abe3132c07785b4ac55ecf8c6c305226b1",
-      "sha256": "83c3f9df1d711bcb728d70e33ec1e0643c83275856258eecabf93b9f907f244a",
-      "size": 285818,
+      "sha1": "f8f86872404649e6f4fe1754745cc1e398d0dd16",
+      "sha256": "0d01464b339ef2ae43f78784be3f22fdc6233896746149910ee188b98c02ee84",
+      "size": 306317,
       "url": "https://mirrorbits.lineageos.org/full/racer/20261231/build-manifest.xml"
     }
   ],
   "type": "nightly",
-  "version": "23.2"
+  "version": "24.0"
 }
