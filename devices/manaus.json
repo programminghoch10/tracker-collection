@@ -1,78 +1,78 @@
 {
-  "date": "2026-09-27",
-  "datetime": 1790467342,
+  "date": "2027-01-01",
+  "datetime": 1798794202,
   "files": [
     {
-      "date": "2026-09-27",
-      "datetime": 1790467342,
-      "filename": "lineage-23.2-20260927-nightly-manaus-signed.zip",
-      "filepath": "/full/manaus/20260927/lineage-23.2-20260927-nightly-manaus-signed.zip",
-      "os_patch_level": "2026-09-01",
-      "os_sdk_level": 36,
-      "ota_property_files": "payload_metadata.bin:4542:139279,payload.bin:4542:1355558261,payload_properties.txt:1355562861:156,apex_info.pb:2140:1349,care_map.pb:3536:959,metadata:69:685,metadata.pb:822:1270                        ",
-      "sha1": "89ed3ef444695d7254186ec241451c4cc07b143a",
-      "sha256": "78c3b87d16f80671c9aa1d269296715c0f8fe68c30584db1e324279c0e35d375",
-      "size": 1355566008,
+      "date": "2027-01-01",
+      "datetime": 1798794202,
+      "filename": "lineage-24.0-20270101-nightly-manaus-signed.zip",
+      "filepath": "/full/manaus/20270101/lineage-24.0-20270101-nightly-manaus-signed.zip",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 37,
+      "ota_property_files": "payload_metadata.bin:4673:140982,payload.bin:4673:1392595799,payload_properties.txt:1392600530:156,apex_info.pb:2148:1453,care_map.pb:3648:978,metadata:69:686,metadata.pb:823:1277                        ",
+      "sha1": "b0daec724231a502b748b46ae465f3f37453f7fb",
+      "sha256": "aee58b9983aa4869018aad03bfb7cf9e2fb12d9dd18534257f9c7cf2998b52c3",
+      "size": 1392603677,
       "type": "nightly",
-      "url": "https://mirrorbits.lineageos.org/full/manaus/20260927/lineage-23.2-20260927-nightly-manaus-signed.zip"
+      "url": "https://mirrorbits.lineageos.org/full/manaus/20270101/lineage-24.0-20270101-nightly-manaus-signed.zip"
     },
     {
       "filename": "boot.img",
-      "filepath": "/full/manaus/20260927/boot.img",
-      "sha1": "9600f125f4ba09f65da70e0905c289b16a3bb99a",
-      "sha256": "98cce233d28ec6bf28424940948f7dfde6f7bd4836bd5230b97e21280c34200d",
+      "filepath": "/full/manaus/20270101/boot.img",
+      "sha1": "1f4647f418b92cc1f9ec9572097f9eff40321f0a",
+      "sha256": "14a000e2227a9d971eebec6cd84b3f25e3561f671d08bf4566d6267afeef25ad",
       "size": 67108864,
-      "url": "https://mirrorbits.lineageos.org/full/manaus/20260927/boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/manaus/20270101/boot.img"
     },
     {
       "filename": "dtbo.img",
-      "filepath": "/full/manaus/20260927/dtbo.img",
-      "sha1": "93e89bf40102c9e99dbf7a297d1375f63cb40b40",
-      "sha256": "cc2ec2c02238d027fdc6bd894978565d9a3231ce0b32492076d8f3226e82750c",
+      "filepath": "/full/manaus/20270101/dtbo.img",
+      "sha1": "c15246fc22f2d9d701be3084e386781318cd1a6c",
+      "sha256": "913879376dfe3493f368e7011592b943b2732eacb673571a8e97d3027744b472",
       "size": 8388608,
-      "url": "https://mirrorbits.lineageos.org/full/manaus/20260927/dtbo.img"
+      "url": "https://mirrorbits.lineageos.org/full/manaus/20270101/dtbo.img"
     },
     {
       "filename": "lk.img",
-      "filepath": "/full/manaus/20260927/lk.img",
-      "sha1": "82cfb201893fc375ca8699c2ea5d7c01de8f3315",
-      "sha256": "eb6923551b99258b467417b23d7c5d2e7fc9e4a6294ee196ac28542740da3a80",
-      "size": 3230992,
-      "url": "https://mirrorbits.lineageos.org/full/manaus/20260927/lk.img"
+      "filepath": "/full/manaus/20270101/lk.img",
+      "sha1": "43ecf97c0c479d8ebde77843f24967bb2c03439d",
+      "sha256": "bc52d670483bf226880bf1f1a5c4ae238085f6c158ebf1bddfbde24eecae5f9b",
+      "size": 3234800,
+      "url": "https://mirrorbits.lineageos.org/full/manaus/20270101/lk.img"
     },
     {
       "filename": "super_empty.img",
-      "filepath": "/full/manaus/20260927/super_empty.img",
-      "sha1": "fc95461e928cabfdee08e1c830a28ed472b8e8d5",
-      "sha256": "dc175e6d396f6883ca5ce4aa983d376eb24990741285b0c467386c7437969cf3",
+      "filepath": "/full/manaus/20270101/super_empty.img",
+      "sha1": "77ea079912241fa90e6007c47d632f434a0dc1aa",
+      "sha256": "dcd5906afbf260b0f809b76f33a85c71ef8037ca432fdf209a5631766e29b6a7",
       "size": 5080,
-      "url": "https://mirrorbits.lineageos.org/full/manaus/20260927/super_empty.img"
+      "url": "https://mirrorbits.lineageos.org/full/manaus/20270101/super_empty.img"
     },
     {
       "filename": "vbmeta.img",
-      "filepath": "/full/manaus/20260927/vbmeta.img",
-      "sha1": "03db13874528304a88218d776d19615ff1ea1b0d",
-      "sha256": "1139a45d960bc422fe5a8df7d2d960b6d0bef6175e27801adfbecbd841d7f4b7",
+      "filepath": "/full/manaus/20270101/vbmeta.img",
+      "sha1": "94158207aeae27bc98956a308db573d0d870b5c6",
+      "sha256": "b12cc7aec50ab028c65cc9c73a3537d0a471ebebfaceca7b054138a294e83454",
       "size": 4096,
-      "url": "https://mirrorbits.lineageos.org/full/manaus/20260927/vbmeta.img"
+      "url": "https://mirrorbits.lineageos.org/full/manaus/20270101/vbmeta.img"
     },
     {
       "filename": "vendor_boot.img",
-      "filepath": "/full/manaus/20260927/vendor_boot.img",
-      "sha1": "4c6fc119a93b6e3a56775bcd2dbca34eb89f05f1",
-      "sha256": "358fe992e1d61cca99e776896e46b61d93170e13d90be7336ba94331e5ab248a",
+      "filepath": "/full/manaus/20270101/vendor_boot.img",
+      "sha1": "85adbf56ad1bb30df7b05efce503254b0d5cc6a0",
+      "sha256": "d0129e172e5876d6ec47f8470fb77c21f4b62cd17892897e626222150144d9c8",
       "size": 67108864,
-      "url": "https://mirrorbits.lineageos.org/full/manaus/20260927/vendor_boot.img"
+      "url": "https://mirrorbits.lineageos.org/full/manaus/20270101/vendor_boot.img"
     },
     {
       "filename": "build-manifest.xml",
-      "filepath": "/full/manaus/20260927/build-manifest.xml",
-      "sha1": "d1c85267faad5e75986470a6d3e1f5f2f0d373bb",
-      "sha256": "88c7a69404ae645d6e7c6267fed8beff40acf4470b607756a9a604d80ede7abe",
-      "size": 286248,
-      "url": "https://mirrorbits.lineageos.org/full/manaus/20260927/build-manifest.xml"
+      "filepath": "/full/manaus/20270101/build-manifest.xml",
+      "sha1": "2aade68be03e6f99f418d2e806f23eede90b3653",
+      "sha256": "9d4bffbb9717f8fc5d3203cc63fc428c5d7676f2b7e4d6b4298dd1c108aec003",
+      "size": 306567,
+      "url": "https://mirrorbits.lineageos.org/full/manaus/20270101/build-manifest.xml"
     }
   ],
   "type": "nightly",
-  "version": "23.2"
+  "version": "24.0"
 }
